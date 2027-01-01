@@ -4,36 +4,39 @@
 
 Write small, readable Python programs; understand what each part does; and debug common errors without relying on copied solutions.
 
-## Beginner foundations module
+## How this module fits the 60-day workbook
 
-Work through the lessons in order. Each lesson follows the programme learning loop: understand, observe, predict, reproduce, modify, apply, and explain. Do not rush because an example ran successfully.
+The workbook is the source of truth for the daily order, exact deliverables, test inputs, and Definition of Done. These lesson notes and notebooks support the Learn and Explain block; they do not replace the day's hands-on lab, DSA task, Fedora/Linux task, or evidence requirements.
 
-| Lesson | Topic | Evidence |
+| Workbook day | Daily focus | Supporting material in this repository |
 |---|---|---|
-| [01](lessons/01-running-python-and-values.md) | Running Python, values, types, and expressions | Small arithmetic and type-inspection program |
-| [02](lessons/02-variables-input-and-conversion.md) | Variables, input, output, and conversion | Personalised input/output program |
-| [03](lessons/03-comparisons-and-conditions.md) | Comparisons, Boolean logic, and conditions | Simple decision program |
-| [04](lessons/04-loops-and-repetition.md) | Loops and repetition | Running-total and input-loop exercises |
+| 1 | Python execution, values, expressions, strings, variables, input and conversion | Lessons [01](lessons/01-running-python-and-values.md) and [02](lessons/02-variables-input-and-conversion.md); [Notebook 01](notebooks/01-running-python-and-values.ipynb) |
+| 2 | Boolean logic and conditionals | Lesson [03](lessons/03-comparisons-and-conditions.md) |
+| 3 | Loops and repetition | Lesson [04](lessons/04-loops-and-repetition.md); [Notebook 04](notebooks/04-loops-and-repetition.ipynb) |
+| 4 | Strings and text processing | Planned next lesson |
+| 5 | Lists, tuples, sets and dictionaries | Planned next lesson |
+| 6 | Files, CSV and JSON | Planned next lesson |
 
-The first guided notebook is [01 — Running Python and Values](notebooks/01-running-python-and-values.ipynb).
-
-For each lesson: read the notes, complete the notebook when provided, save independent work as `.py` files in the learner's journey repository, and explain the result to the mentor.
+The day mapping follows the workbook's first six Python days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day.
 
 ## Full subject progression
 
-1. Running Python and using the interpreter.
-2. Values, types, variables, and expressions.
-3. Input and output.
-4. Conditions and Boolean logic.
-5. Loops and iteration.
-6. Strings and common string operations.
-7. Lists, tuples, sets, and dictionaries.
+1. Running Python, values, types, variables, and expressions.
+2. Input and output and type conversion.
+3. Conditions and Boolean logic.
+4. Loops and iteration.
+5. Strings and common string operations.
+6. Lists, tuples, sets, and dictionaries.
+7. Reading and writing files, CSV, and JSON.
 8. Functions, parameters, return values, and scope.
-9. Reading and writing files.
+9. Modules and imports.
 10. Exceptions and basic error handling.
-11. Modules, imports, and virtual environments.
-12. Testing and debugging.
-13. Small integrated programs.
+11. Classes, objects, composition, and polymorphism.
+12. Generators and comprehensions.
+13. Virtual environments, testing, debugging, logging, and code quality.
+14. Small integrated programs.
+
+This broader sequence continues into later workbook blocks; it is not extra work to add to the first six days.
 
 ## Practice principles
 
@@ -50,4 +53,4 @@ Use Jupyter notebooks for guided exploration and visualising intermediate result
 
 ## Evidence
 
-Keep independent exercises, small programs, test cases, and short explanations in the learner's journey repository.
+Keep independent exercises, small programs, test cases, and short explanations in the learner's journey repository. Follow the workbook's exact deliverable names, validation inputs, and completion criteria.
