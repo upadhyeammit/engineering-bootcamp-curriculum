@@ -1,38 +1,38 @@
 # 60-Day Mandatory Core Task Map
 
-This map mirrors the workbook's **one mandatory core task per day** rule. There is exactly one required task across all study blocks on each day. Other DSA problems, main-lab examples and secondary labs are optional reinforcement unless named here.
+This map mirrors the workbook's **one mandatory core task per day** rule. There is exactly one required task across all study blocks on each day. The DSA block remains a daily 60-minute practice habit. Eight selected DSA problems are this day's one mandatory core task; on all other days DSA practice is scheduled reinforcement, not a separate submission or completion requirement. Main-lab examples and secondary labs are optional unless named here.
 
 | Day | Primary area | One mandatory core task |
 |---:|---|---|
 | 1 | Python | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. |
 | 2 | Python | Build a grade calculator for one mark using the documented grade bands. |
 | 3 | Python | Build a multiplication-table program for a number from 1 through 10. |
-| 4 | DSA / strings | Implement a case-insensitive vowel counter. |
+| 4 | DSA / strings | Implement DSA Bank Day 4: a case-insensitive vowel counter. |
 | 5 | Python / collections | Build a dictionary-based phonebook with add, find and update operations. |
 | 6 | Python / files | Read the supplied students.csv and print the average marks. |
 | 7 | Python / functions | Create math utility functions and import/call them from a separate program. |
-| 8 | DSA / strings | Implement a basic valid-palindrome checker using normalisation and two pointers. |
+| 8 | DSA / two pointers | Implement DSA Bank Day 8: valid palindrome using normalisation and two pointers. |
 | 9 | Python / modules | Create and use a small texttools package. |
 | 10 | Python / exceptions | Build a command-line division program handling invalid input and division by zero separately. |
-| 11 | Python / OOP | Implement the BankAccount class with deposit, withdraw and balance behaviour. |
+| 11 | DSA / hash maps | Implement DSA Bank Day 11: Two Sum, explaining brute force before the dictionary approach. |
 | 12 | Python / OOP | Implement the OOP notification example: a base Notifier, EmailNotifier and ConsoleNotifier, and an AlertService that receives a Notifier. |
 | 13 | Python / generators | Write generators for non-empty log lines and lines containing ERROR. |
 | 14 | Python / collections | Produce the top three student records with the specified sort and tie-break rules. |
 | 15 | Python / debugging | Debug the supplied script with pdb and add useful logging to a second script. |
-| 16 | Python / engineering setup | Create and activate a project virtual environment, install pytest inside it, and record the dependency in requirements.txt. |
+| 16 | DSA / stacks | Implement DSA Bank Day 16: Valid Parentheses using a stack. |
 | 17 | Python / testing | Create a calculator test suite with at least ten pytest cases. |
-| 18 | Python / quality | Run Ruff checks and formatting; fix issues and verify the final check. |
+| 18 | DSA / sliding window | Implement DSA Bank Day 18: Maximum Average Subarray I using a sliding window. |
 | 19 | Linux | Navigate the filesystem using pwd, ls, cd and Home-relative paths. |
 | 20 | Linux | Build a find/grep pipeline to locate matching text in supplied practice files. |
 | 21 | Linux | Demonstrate file permissions using a disposable practice directory. |
 | 22 | Linux | Inspect a process and safely stop a disposable process started by the learner. |
-| 23 | Linux | Inspect Fedora system information and package history; install tree only if absent. |
+| 23 | DSA / linked lists | Implement DSA Bank Day 23: build and print a linked list, including empty and one-node cases. |
 | 24 | Linux / systemd | Inspect a running service and its logs without changing configuration. |
 | 25 | Bash | Create system_summary.sh to report basic host and disk information. |
 | 26 | Bash | Build backup_check.sh with directory validation, file counting and large-file reporting. |
-| 27 | Bash / text processing | Use awk and sed to produce a report from a six-row marks file. |
+| 27 | DSA / trees | Implement DSA Bank Day 27: maximum depth of a binary tree using recursive DFS. |
 | 28 | Networking | Use Fedora networking tools to identify interfaces, addresses, route and neighbour information. |
-| 29 | Networking | Solve the three supplied IPv4/CIDR subnetting exercises. |
+| 29 | DSA / graphs | Implement DSA Bank Day 29: BFS traversal using a queue and visited set. |
 | 30 | Networking / DNS | Investigate A, AAAA and MX records for example.com using getent and dig. |
 | 31 | Networking / TCP | Start a local HTTP server and inspect its socket and client request. |
 | 32 | Networking / HTTP | Use curl to inspect an HTTPS response, headers, status and timing. |
@@ -64,6 +64,12 @@ This map mirrors the workbook's **one mandatory core task per day** rule. There 
 | 58 | Interview preparation / Git | Complete the Git/GitHub collaboration exercise including conflict, PR review, merge and revert. |
 | 59 | Mock interview | Complete Mock Technical Interview 1 as one integrated assessment. |
 | 60 | Final assessment | Complete the final independent readiness assessment across SQL, Git, Fedora and portfolio explanation. |
+
+## DSA milestone days
+
+The eight mandatory DSA milestones are Days **4, 8, 11, 16, 18, 23, 27 and 29**. They are deliberately spread across strings, two pointers, hash maps, stacks, sliding windows, linked lists, trees and graphs. The remaining DSA bank problems still provide daily practice; they are not all mandatory submissions.
+
+On a DSA milestone day, that DSA problem is the only mandatory core task. The other subject exercise and secondary lab remain useful optional reinforcement. This is intentional: the programme keeps one completion target per day rather than creating a second mandatory task.
 
 ## What counts as optional
 
