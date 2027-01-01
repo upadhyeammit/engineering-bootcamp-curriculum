@@ -26,7 +26,7 @@ On these days, the DSA problem is the only mandatory core task; the other subjec
 
 ## Milestone lesson
 
-- [Day 4 — String traversal and counting](lessons/01-string-traversal-and-counting.md) supports the mandatory Count Vowels task. The other DSA milestone lessons will be added in workbook order.
+- [Day 4 — String traversal and counting](lessons/01-string-traversal-and-counting.md) and the [Day 4 Count Vowels lab](../../labs/python-foundations/day-04-count-vowels.md) support the mandatory task. The other DSA milestone lessons will be added in workbook order.
 
 ## Suggested progression
 
