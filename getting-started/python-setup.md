@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Prepare a safe, simple Python environment for the first days of the bootcamp. This guide verifies the existing installation first; it does not ask learners to change system packages.
+Verify that Python is ready for the first days of the bootcamp. This guide checks the existing installation; it does not ask learners to change system packages or create a virtual environment before that topic is taught.
 
 ## 1. Check Python
 
@@ -12,13 +12,7 @@ Open Konsole and run:
 python3 --version
 ~~~
 
-A Python 3 version should be displayed. Also check that the venv module is available:
-
-~~~bash
-python3 -m venv --help
-~~~
-
-If either command is unavailable, stop and ask the mentor to check the workstation. Do not install packages with sudo as part of this beginner setup.
+A Python 3 version should be displayed. If the command is unavailable, stop and ask the mentor to check the workstation. Do not install packages with sudo as part of this beginner setup.
 
 ## 2. Create a practice folder
 
@@ -29,26 +23,18 @@ cd ~/engineering/python-check
 
 The tilde (~) means the learner's home directory.
 
-## 3. Create and activate a virtual environment
+## 3. Create and run a Python file
 
-~~~bash
-python3 -m venv .venv
-source .venv/bin/activate
+Open the folder in VS Code or use a terminal editor. Create a file named hello.py with:
+
+~~~python
+print("Python is ready")
 ~~~
 
-When it is active, the terminal prompt usually shows (.venv). Check which Python is being used:
+Run it:
 
 ~~~bash
-which python
-python --version
-~~~
-
-The path should point inside the .venv folder.
-
-## 4. Run a tiny check
-
-~~~bash
-python -c "print('Python is ready')"
+python3 hello.py
 ~~~
 
 Expected output:
@@ -57,24 +43,19 @@ Expected output:
 Python is ready
 ~~~
 
-Deactivate the environment:
+## Scope boundary
 
-~~~bash
-deactivate
-~~~
-
-The first three days do not require third-party packages. Day 17 introduces pytest and dependency recording in more detail.
+Use the system's existing Python 3 installation for the first lessons. Virtual environments and dependency installation are introduced later in the workbook; do not add them to Day 1–6 setup.
 
 ## Common issues
 
 - If python3 is missing, stop and ask the mentor.
-- If activation is not visible in the prompt, check whether the source command completed.
-- If which python points outside .venv after activation, ask the mentor before proceeding.
+- If the file is not found, check the current directory with pwd and list files with ls.
+- If the file does not run, check its name and spelling before changing system settings.
 - Do not use sudo or modify system Python.
 
 ## Ready check
 
 - [ ] python3 --version works.
-- [ ] A virtual environment can be created.
-- [ ] The environment can be activated and deactivated.
-- [ ] A one-line Python command runs.
+- [ ] A small .py file can be created.
+- [ ] python3 hello.py runs and prints the expected line.
