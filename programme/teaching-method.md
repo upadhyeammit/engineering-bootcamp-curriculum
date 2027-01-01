@@ -6,6 +6,27 @@ Teach concepts in small, connected steps. Start with the problem a tool or conce
 
 Avoid assuming that a learner understands words such as process, path, variable, query, repository, or algorithm. Define them in plain language and revisit them in context.
 
+## The daily task rule
+
+Every study day must have **one clearly identified mandatory core task**. It may be a small program, coding problem, command-line exercise, investigation, mini-project, written explanation, or practical demonstration—whichever best proves that day's learning objective.
+
+The mandatory task must:
+- Be achievable by a beginner within the time allocated to that subject.
+- Directly practise the day's stated learning objective.
+- Produce one clear piece of evidence (a file, program, output, explanation, diagram, test result, or demonstrated skill).
+- Have explicit acceptance criteria and a small set of test cases where applicable.
+- Be independently achievable without copying a worked solution or depending on a future day's material.
+- Be the task the mentor checks first.
+
+Everything else must be labelled separately as one of:
+- **Good to know:** useful context that helps understanding, but is not required for the day's completion.
+- **Optional practice:** extra exercises for learners who finish the mandatory task and can explain it.
+- **Explore later:** interesting adjacent material deliberately outside the current scope.
+
+Do not quietly turn optional work into an expectation. Do not require learners to complete every example, variation, reading link, or extension to mark the day complete.
+
+If the workbook already lists several small exercises, identify one as the mandatory core task and classify the others as optional practice, unless the workbook explicitly defines a combined deliverable as the day's required outcome. Keep the workbook and repository consistent.
+
 ## Standard lesson flow
 
 1. **Why:** State the practical problem.
@@ -14,9 +35,9 @@ Avoid assuming that a learner understands words such as process, path, variable,
 4. **Demonstration:** Show a short example and narrate each decision.
 5. **Prediction:** Ask the learner what they expect before execution.
 6. **Guided practice:** Reproduce the example with support.
-7. **Variation:** Change an input or requirement.
-8. **Independent task:** Solve a small related problem without step-by-step instructions.
-9. **Explanation:** Ask the learner to explain the solution and a possible failure.
+7. **Mandatory core task:** Complete the one independent task that proves the day's objective.
+8. **Check:** Run the acceptance tests and explain the result.
+9. **Optional extension:** Offer further practice only after the core task is complete.
 10. **Reflection:** Record what is understood and what needs revisiting.
 
 ## Teaching beginners
@@ -29,6 +50,7 @@ Avoid assuming that a learner understands words such as process, path, variable,
 - Keep the first successful exercise small.
 - Revisit earlier ideas in later tasks.
 - Distinguish memorising a command from understanding its effect.
+- Protect time for breaks and recall; do not fill every minute with new material.
 
 ## Questions mentors should ask
 
@@ -47,3 +69,5 @@ Avoid assuming that a learner understands words such as process, path, variable,
 - Treating speed as the primary measure of progress.
 - Accepting copied output as evidence of understanding.
 - Comparing learners against each other instead of measuring individual progress.
+- Making optional exercises feel compulsory.
+- Adding extra topics just to make a lesson appear comprehensive.
