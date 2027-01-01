@@ -13,7 +13,7 @@ The programme has **six focused study hours per day**. Revision and weekly conso
 | 11:50–12:00 | 10 min | Break | Short break. |
 | 12:00–13:00 | 60 min | D — Secondary lab | Complete the day's Linux, networking, Git or SQL practice. It is optional unless selected as the day's single core task. |
 | 13:00–13:30 | 30 min | Lunch | Not counted as study. |
-| 13:30–14:30 | 60 min | E — Evidence, revision and recall | Normal days: 20 min revision + 40 min evidence. Weekly consolidation days: 40 min consolidation + 20 min evidence. |
+| 13:30–14:30 | 60 min | E — Evidence, revision and recall | Normal days: 20 min revision + 40 min evidence. Weekly consolidation days: the full 60 min is used for 15 min recall, 20 min mixed practice, 15 min explanation/weak-area identification and 10 min evidence/review-queue update. |
 | 14:30–16:30 | 120 min | Classes and travel | Protected time; no assigned bootcamp task. |
 
 ## Normal Evidence and Recall block (60 minutes)
