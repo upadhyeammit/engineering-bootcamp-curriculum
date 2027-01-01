@@ -14,3 +14,4 @@ Assess learners individually. Record evidence, mastery level, and a specific nex
 ## Pilot review
 
 - [Days 1–6 specification review](pilot-review-days-01-06.md) — core-task checks, scope findings, and remaining learner/workstation validation.
+- [Student dry-run observation template — Days 1–6](student-dry-run-observation-days-01-06.md) — use one copy per learner during the beginner-led workstation review.
