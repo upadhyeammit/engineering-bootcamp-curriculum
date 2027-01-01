@@ -8,14 +8,16 @@ The programme builds practical foundations in Python, data structures and algori
 
 - **This repository** is the shared curriculum: teaching notes, labs, notebooks, project specifications, and assessment guidance.
 - **Each student's journey repository** is their individual workspace and evidence portfolio. Students should commit their own work there and should not copy each other's solutions.
-- **The workbook** is the operational tracker for daily tasks, time blocks, progress, and mentor checkpoints.
+- **The workbook** is the operational tracker for daily tasks, time blocks, progress, mentor checkpoints and the individual revision queue.
+- **Revision** is timeboxed inside the existing evidence block; it does not add hours or another daily completion task.
 - **JupyterLab** is used for guided, exploratory lessons where seeing intermediate results helps.
 - **VS Code and the terminal** are used for normal program files, projects, debugging, and system work.
 
 ## Start here
 
 1. Read [Programme Start Here](programme/START-HERE.md).
-2. Review the [teaching method](programme/teaching-method.md).
+2. Review the [teaching method](programme/teaching-method.md) and [daily schedule](programme/daily-schedule.md).
+3. Understand the [revision system](programme/revision-system.md).
 3. Follow the relevant setup guides in [getting-started](getting-started/).
 4. Use the subject guides in [subjects](subjects/) alongside the daily workbook.
 5. Record work, questions, mistakes, and reflections in each student's own repository.
