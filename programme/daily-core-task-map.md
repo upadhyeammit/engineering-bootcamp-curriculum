@@ -1,6 +1,6 @@
 # 60-Day Mandatory Core Task Map
 
-This map mirrors the workbook's **one mandatory core task per day** rule. There is exactly one required task across all study blocks on each day. The DSA block remains a daily 60-minute practice habit. Eight selected DSA problems are this day's one mandatory core task; on all other days DSA practice is scheduled reinforcement, not a separate submission or completion requirement. Main-lab examples and secondary labs are optional unless named here.
+This map mirrors the workbook's **one mandatory core task per day** rule. There is exactly one required task across all study blocks on each day. The DSA block remains a daily 60-minute practice habit. Nine selected DSA problems are this day's one mandatory core task; on all other days DSA practice is scheduled reinforcement, not a separate submission or completion requirement. Main-lab examples and secondary labs are optional unless named here.
 
 | Day | Primary area | One mandatory core task |
 |---:|---|---|
