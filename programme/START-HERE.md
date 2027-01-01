@@ -30,6 +30,8 @@ The workbook allocates approximately six focused hours per day:
 
 Take short breaks between blocks. The aim is focused learning, not uninterrupted screen time.
 
+**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook. The DSA and secondary-lab blocks are optional reinforcement unless that day's core-task entry selects one of them. Complete the core task first; use remaining time for the other practice.
+
 ## The learning loop
 
 Use this sequence in every subject:
@@ -85,4 +87,4 @@ Evidence can be a source file, notebook, terminal transcript with sensitive info
 
 ## Definition of done
 
-A task is complete when the learner can demonstrate the result, explain the important steps, and identify at least one way to verify it. Merely marking a checkbox or copying a command is not enough.
+A day is complete when the learner has completed its one mandatory core task, demonstrated the result, explained the important steps, and identified at least one way to verify it. Optional practice is valuable but does not block daily completion. Merely marking a checkbox or copying a command is not enough.
