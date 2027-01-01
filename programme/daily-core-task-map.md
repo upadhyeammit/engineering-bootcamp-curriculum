@@ -73,7 +73,7 @@ On a DSA milestone day, that DSA problem is the only mandatory core task. The ot
 
 ## What counts as optional
 
-Unless a task is selected in the table above, the day's other DSA problem, additional examples in the main lab, secondary lab and extension reading are optional reinforcement. They can be used for extra practice, spaced revision or mentor-led remediation, but they do not block daily completion.
+Unless a task is selected in the table above, the day's other DSA problem, additional examples in the main lab, secondary lab and extension reading are optional reinforcement. They can be used for extra practice, spaced revision or mentor-led remediation, but they do not block daily completion. On Day 54, the timed Python revision activity is also optional reinforcement; the substring-search DSA problem is the single mandatory core task.
 
 ## Completion standard
 
