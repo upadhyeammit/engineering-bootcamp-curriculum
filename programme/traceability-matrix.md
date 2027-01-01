@@ -13,7 +13,7 @@
 
 ## Day-by-day mapping
 
-| Day | Mandatory core task | Subject guide | Supporting asset target | Checkpoint 1 status |
+| Day | Mandatory core task | Subject guide | Supporting asset target | Status after initial pilot work |
 |---:|---|---|---|---|
 | 1 | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. | `subjects/python/README.md` | Existing Python lesson(s): 01 + 02; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
 | 2 | Build a grade calculator for one mark using the documented grade bands. | `subjects/python/README.md` | Existing Python lesson(s): 03; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
