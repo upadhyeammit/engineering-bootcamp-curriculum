@@ -18,9 +18,9 @@
 | 1 | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. | `subjects/python/README.md` | Existing lessons 01 + 02; mandatory calculator exercise is in Lesson 01 | Existing lesson; learner dry-run pending |
 | 2 | Build a grade calculator for one mark using the documented grade bands. | `subjects/python/README.md` | Existing Lesson 03 includes the grade-calculator task | Existing lesson; learner dry-run pending |
 | 3 | Build a multiplication-table program for a number from 1 through 10. | `subjects/python/README.md` | Existing Lesson 04 includes the multiplication-table task | Existing lesson; learner dry-run pending |
-| 4 | Implement DSA Bank Day 4: a case-insensitive vowel counter. | `subjects/dsa/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 5 | Build a dictionary-based phonebook with add, find and update operations. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 6 | Read the supplied students.csv and print the average marks. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 4 | Implement DSA Bank Day 4: a case-insensitive vowel counter. | `subjects/dsa/README.md` | DSA string traversal lesson + Day 4 lab committed; test examples checked | Draft committed; learner dry-run pending |
+| 5 | Build a dictionary-based phonebook with add, find and update operations. | `subjects/python/README.md` | Python collections lesson + Day 5 phonebook lab committed | Draft committed; learner dry-run pending |
+| 6 | Read the supplied students.csv and print the average marks. | `subjects/python/README.md` | Python files/CSV lesson + Day 6 lab + students.csv committed | Fixture average verified; learner dry-run pending |
 | 7 | Create math utility functions and import/call them from a separate program. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 8 | Implement DSA Bank Day 8: valid palindrome using normalisation and two pointers. | `subjects/dsa/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 9 | Create and use a small texttools package. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
@@ -129,11 +129,24 @@ The workbook's Traceability Matrix includes a day-by-day fixture column. The fol
 
 These fixtures are not considered available merely because the workbook calls them “supplied”. At Checkpoint 1, the repository audit found no populated labs directory or corresponding fixture bundle. Each asset must be committed and its expected output independently checked before the task is marked ready.
 
+## Initial pilot-pack progress
+
+A first beginner-facing pilot for Days 1–6 is now in the repository:
+
+- Python setup guide for Fedora: `getting-started/python-setup.md`.
+- Day 5 collections/dictionaries lesson and Day 6 files/CSV/JSON lesson.
+- Day 4 DSA string-traversal lesson.
+- Day 4 Count Vowels, Day 5 Phonebook and Day 6 CSV Report lab briefs.
+- Synthetic `students.csv` fixture and data README. Its five rows total 380 marks; the expected average is 76.0. The fixture calculation and the vowel-count examples were checked locally.
+- Lab and data indexes were added.
+
+This is a **draft pilot**, not yet a validated teaching pack. The next quality step is a beginner dry-run: follow the instructions literally from a clean project directory, check every link and expected output, and remove any step that assumes a concept not yet taught. The first three existing Python lessons remain in place; their full beginner dry-run is also pending.
+
 ## Next execution order
 
 1. Review the day-by-day mappings and resolve any scope/prerequisite gaps.
-2. Build the first complete teaching pack for Days 1–6 as a pilot, including runnable code and datasets.
-3. Dry-run the pilot with a beginner lens; fix confusing instructions before scaling the pattern to later days.
+2. Dry-run the Days 1–6 pilot pack from a clean learner workspace, including the CSV fixture and all relative links.
+3. Fix the pilot based on the dry-run before scaling the pattern to later days.
 4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit.
 
 The detailed row-level fields (exact workbook scope, acceptance text, evidence, DSA milestone preparation, fixture dependencies and the per-day core-task scope audit) are maintained in the workbook’s **Traceability Matrix** sheet.
