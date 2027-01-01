@@ -97,6 +97,17 @@ A supporting asset is complete only when it includes:
 - Linux/Fedora, Bash, networking, Git/GitHub, PostgreSQL/SQL and open-source have overview guides; detailed lesson packs, datasets and lab assets remain to be built.
 - Dedicated mentor guidance, detailed mock-interview materials and verified student journey repositories remain outstanding.
 
+## Core-task scope review
+
+The workbook's validation column sometimes includes checks for the day's optional examples or adjacent subject practice, not just the selected core task. Those checks must not silently become extra mandatory work. The workbook Traceability Matrix has a per-day **Core-task scope audit** column; the key review flags are:
+
+- **Clearly separate/optional checks:** Day 3 (sum/prime/guessing examples), Day 4 (palindrome/email examples), Day 8 (discount/tax), Day 10 (age/name validation), Day 11 (banking operations), Day 16 (pytest environment checks), Day 18 (compileall/Ruff), Day 23 (DNF package metadata), Day 27 (awk/missing-file checks), Day 29 (subnet arithmetic), and Day 54 (extra Two Sum/Valid Anagram problems).
+- **Related extensions that should remain optional unless deliberately included in core acceptance:** Days 12, 14, 20, 22, 25, 28, 32, 34, 35, 41, 43, 55, 56 and 58.
+- **Clarify assessment scope:** Day 60 lists two unseen problems in validation although the core task names SQL, Git, Fedora and portfolio readiness. Decide explicitly whether those problems are part of the final assessment or optional reinforcement.
+- **Core-aligned validation:** keep tests that directly verify the selected core deliverable, such as Day 2's out-of-range grade rejection, Day 6's CSV file handling, Day 13's generator behaviour, and Day 53's transaction rollback on invalid inventory data.
+
+This review preserves the programme rule: exactly one mandatory core task per day. If a validation item is not required to demonstrate that task, label it optional/reinforcement or move it to the appropriate day/asset. Do not expand a core task without checking time and beginner load.
+
 ## Fixture and dependency inventory
 
 The workbook's Traceability Matrix includes a day-by-day fixture column. The following are the high-priority assets that must be created before the related labs can be run:
@@ -125,4 +136,4 @@ These fixtures are not considered available merely because the workbook calls th
 3. Dry-run the pilot with a beginner lens; fix confusing instructions before scaling the pattern to later days.
 4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit.
 
-The detailed row-level fields (exact workbook scope, acceptance text, evidence, DSA milestone preparation and fixture dependencies) are maintained in the workbook’s **Traceability Matrix** sheet.
+The detailed row-level fields (exact workbook scope, acceptance text, evidence, DSA milestone preparation, fixture dependencies and the per-day core-task scope audit) are maintained in the workbook’s **Traceability Matrix** sheet.
