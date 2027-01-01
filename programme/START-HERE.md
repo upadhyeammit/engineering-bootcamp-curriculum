@@ -24,13 +24,19 @@ The workbook allocates approximately six focused hours per day:
 
 1. Learn — 90 minutes.
 2. Main practical lab — 90 minutes.
-3. DSA practice — 60 minutes.
+3. DSA practice — 60 minutes (daily habit; one of eight milestone problems is the day's core task).
 4. Secondary lab — 60 minutes.
 5. Evidence, recall, and reflection — 60 minutes.
 
 Take short breaks between blocks. The aim is focused learning, not uninterrupted screen time.
 
-**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook and mirrored in the [60-day mandatory core task map](daily-core-task-map.md). The DSA and secondary-lab blocks are optional reinforcement unless that day's core-task entry selects one of them. Complete the core task first; use remaining time for the other practice.
+**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook and mirrored in the [60-day mandatory core task map](daily-core-task-map.md). The DSA block is a daily practice habit, not a separate submission requirement. On Days 4, 8, 11, 16, 18, 23, 27 and 29, the DSA problem is the day's one mandatory core task. On other days, use the DSA block for practice and reinforcement. The secondary-lab block is optional unless the day's core-task entry selects it. Complete the one core task first; use remaining time for other practice.
+
+## Revision inside the six-hour day
+
+The 60-minute evidence block includes revision; do not add study hours. On normal days, use 20 minutes for active revision (10 minutes recalling yesterday's learning and 10 minutes on one due spaced-review concept) and 40 minutes for validation, evidence, explanation and status updates. On Days 7, 14, 21, 28, 35, 42, 49 and 56, use 40 minutes for weekly consolidation (15 minutes recall, 15 minutes mixed practice, 10 minutes explaining and identifying gaps) and 20 minutes for evidence/status.
+
+Use review intervals of N+1, N+3, N+7, N+14 and N+30 as prompts, not five compulsory assignments. Review no more than two concepts in one day. Prioritise weak foundations; move lower-priority items forward rather than creating a backlog. Track Shravani and Kadambari separately.
 
 ## The learning loop
 
