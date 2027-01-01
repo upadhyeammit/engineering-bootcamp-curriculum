@@ -20,7 +20,7 @@ This map mirrors the workbook's **one mandatory core task per day** rule. There 
 | 14 | Python / collections | Produce the top three student records with the specified sort and tie-break rules. |
 | 15 | Python / debugging | Debug the supplied script with pdb and add useful logging to a second script. |
 | 16 | DSA / stacks | Implement DSA Bank Day 16: Valid Parentheses using a stack. |
-| 17 | Python / testing | Create a calculator test suite with at least ten pytest cases. |
+| 17 | Python / testing | Create a project virtual environment, install pytest, build calculator.py and a test suite with at least ten cases, and record pytest in requirements.txt. |
 | 18 | DSA / sliding window | Implement DSA Bank Day 18: Maximum Average Subarray I using a sliding window. |
 | 19 | Linux | Navigate the filesystem using pwd, ls, cd and Home-relative paths. |
 | 20 | Linux | Build a find/grep pipeline to locate matching text in supplied practice files. |
