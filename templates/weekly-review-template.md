@@ -10,6 +10,12 @@
 
 [Link to commits, notebooks, programs, labs, or notes.]
 
+## Revision queue check
+
+- Which concepts were due for review?
+- Which one or two concepts were prioritised?
+- What was moved forward to avoid overload?
+
 ## Concepts to revisit
 
 | Concept | Current mastery (0–3) | Next review |
