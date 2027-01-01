@@ -15,11 +15,11 @@ The 13:30–14:30 Evidence and Recall block remains 60 minutes.
 
 **Weekly consolidation days: 7, 14, 21, 28, 35, 42, 49 and 56**
 - 15 minutes: cumulative recall without notes.
-- 15 minutes: mixed practice using earlier concepts.
-- 10 minutes: explain one concept aloud and identify a weak area.
-- 20 minutes: save evidence, update status and plan the next review.
+- 20 minutes: mixed practice using earlier concepts.
+- 15 minutes: explain one concept aloud and identify a weak area.
+- 10 minutes: save a brief evidence note, update status and plan the next review.
 
-Weekly consolidation replaces the normal 20-minute revision routine; it does not add time or create another mandatory task. The day's single core task remains the only daily completion requirement.
+Weekly consolidation uses the full 60-minute evidence block in place of the normal 20-minute revision + 40-minute evidence split; it does not add time or create another mandatory task. The day's single core task remains the only daily completion requirement.
 
 ## Spaced-review intervals
 
