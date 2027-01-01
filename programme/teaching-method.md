@@ -8,7 +8,7 @@ Avoid assuming that a learner understands words such as process, path, variable,
 
 ## The daily task rule
 
-Every study day must have **one clearly identified mandatory core task**. It may be a small program, coding problem, command-line exercise, investigation, mini-project, written explanation, or practical demonstration—whichever best proves that day's learning objective.
+Every study day must have **exactly one clearly identified mandatory core task across all subjects and time blocks**. It may be a small program, coding problem, command-line exercise, investigation, mini-project, written explanation, or practical demonstration—whichever best proves that day's learning objective. It is not one mandatory task per block or per subject. The workbook's daily core-task column is the authority for which task is mandatory.
 
 The mandatory task must:
 - Be achievable by a beginner within the time allocated to that subject.
@@ -25,7 +25,7 @@ Everything else must be labelled separately as one of:
 
 Do not quietly turn optional work into an expectation. Do not require learners to complete every example, variation, reading link, or extension to mark the day complete.
 
-If the workbook already lists several small exercises, identify one as the mandatory core task and classify the others as optional practice, unless the workbook explicitly defines a combined deliverable as the day's required outcome. Keep the workbook and repository consistent.
+If the workbook lists several exercises across Python, DSA, Linux, networking, Git, SQL or secondary labs, select only one as the day's mandatory core task. Label every other exercise and lab as optional practice, good to know, or explore later. Some days may select a DSA task as the core task; on those days the main and secondary labs remain optional. Distribute core-task selections strategically so every subject receives meaningful required practice over the programme. Keep the workbook and repository consistent.
 
 ## Standard lesson flow
 
