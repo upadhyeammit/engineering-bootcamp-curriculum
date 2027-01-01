@@ -24,6 +24,10 @@ Nine problems are selected as mandatory DSA milestones and become the day's **on
 
 On these days, the DSA problem is the only mandatory core task; the other subject exercises and secondary lab are optional reinforcement. On all other days, continue the daily DSA practice without creating another completion requirement. The remaining bank problems still matter as practice, spaced revision and mentor-selected remediation.
 
+## Milestone lesson
+
+- [Day 4 — String traversal and counting](lessons/01-string-traversal-and-counting.md) supports the mandatory Count Vowels task. The other DSA milestone lessons will be added in workbook order.
+
 ## Suggested progression
 
 1. Problem statements, examples, and constraints.
