@@ -10,3 +10,7 @@ Use assessments to establish what each learner can do independently and what nee
 - **Communication:** describe the approach and trade-offs.
 
 Assess learners individually. Record evidence, mastery level, and a specific next step. A completed task is not automatically proof of mastery.
+
+## Pilot review
+
+- [Days 1–6 specification review](pilot-review-days-01-06.md) — core-task checks, scope findings, and remaining learner/workstation validation.
