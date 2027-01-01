@@ -137,7 +137,7 @@ A first beginner-facing pilot for Days 1–6 is now in the repository:
 - Day 5 collections/dictionaries lesson and Day 6 files/CSV/JSON lesson.
 - Day 4 DSA string-traversal lesson.
 - Day 4 Count Vowels, Day 5 Phonebook and Day 6 CSV Report lab briefs.
-- Synthetic `students.csv` fixture and data README. Its five rows total 380 marks; the expected average is 76.0. The fixture calculation and the vowel-count examples were checked locally.
+- Synthetic `students.csv` fixture and data README. Its five rows total 380 marks; the expected average is 76.0. The CSV calculation, vowel-count cases, basic phonebook dictionary operations and a simple Python file run were smoke-tested in a clean temporary directory. A Fedora workstation and beginner-led dry-run are still pending.
 - Lab and data indexes were added.
 
 This is a **draft pilot**, not yet a validated teaching pack. The next quality step is a beginner dry-run: follow the instructions literally from a clean project directory, check every link and expected output, and remove any step that assumes a concept not yet taught. The first three existing Python lessons remain in place; their full beginner dry-run is also pending.
