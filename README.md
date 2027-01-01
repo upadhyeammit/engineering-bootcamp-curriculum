@@ -37,3 +37,8 @@ The curriculum is designed for beginners. It assumes limited prior practical exp
 - Include expected outcomes and common failure modes in labs.
 - Do not put passwords, tokens, private keys, or personal data in Git.
 - Keep student-specific solutions and assessment records in the student's private journey repository, not here.
+
+
+## Curriculum planning
+
+- [Curriculum traceability matrix](programme/traceability-matrix.md)
