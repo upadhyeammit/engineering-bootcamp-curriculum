@@ -25,7 +25,7 @@ Everything else must be labelled separately as one of:
 
 Do not quietly turn optional work into an expectation. Do not require learners to complete every example, variation, reading link, or extension to mark the day complete.
 
-If the workbook lists several exercises across Python, DSA, Linux, networking, Git, SQL or secondary labs, select only one as the day's mandatory core task. Label every other exercise and lab as optional practice, good to know, or explore later. Some days may select a DSA task as the core task; on those days the main and secondary labs remain optional. Distribute core-task selections strategically so every subject receives meaningful required practice over the programme. Keep the workbook and repository consistent.
+If the workbook lists several exercises across Python, DSA, Linux, networking, Git, SQL or secondary labs, select only one as the day's mandatory core task. Label every other exercise and lab as optional practice, good to know, or explore later. The 60-minute DSA block is a daily practice habit. The eight DSA milestone days are 4, 8, 11, 16, 18, 23, 27 and 29; on those days the selected DSA problem is the one mandatory core task and the other labs remain optional. On all other days, DSA practice continues but is not a separate daily deliverable. Keep the workbook, core-task map and DSA guide consistent.
 
 ## Standard lesson flow
 
@@ -39,6 +39,17 @@ If the workbook lists several exercises across Python, DSA, Linux, networking, G
 8. **Check:** Run the acceptance tests and explain the result.
 9. **Optional extension:** Offer further practice only after the core task is complete.
 10. **Reflection:** Record what is understood and what needs revisiting.
+
+## Daily DSA practice routine
+
+Use the 60-minute DSA block consistently:
+
+1. 10 minutes — recall the previous pattern or trace a small example.
+2. 10 minutes — restate today's problem, inputs, outputs and constraints; work through an example by hand.
+3. 30 minutes — attempt an implementation independently, then test edge cases.
+4. 10 minutes — explain the solution, correctness and time/space complexity.
+
+Only the eight milestone problems are mandatory core tasks. On other days, the learner should practise the scheduled problem, but it does not create a second daily completion requirement or require a separate submission. A mentor may use the bank to diagnose gaps or choose an additional review problem.
 
 ## Teaching beginners
 
