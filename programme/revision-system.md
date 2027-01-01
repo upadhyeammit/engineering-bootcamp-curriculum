@@ -58,4 +58,4 @@ Examples include Python values, control flow, functions, lists and dictionaries;
 
 ## Evidence and tracking
 
-Record learner, concept, first-learning day, review dates, last review, next review, help level (0–3), and a short note about the gap or next action. Use the workbook's Revision Tracker or the learner's own journey repository. Never merge the two learners' review queues.
+Record learner, concept, first-learning day, review dates, last review, next review, help level (0–3), and a short note about the gap or next action. Use the workbook's Revision Tracker or the [individual revision-log template](../templates/revision-log-template.md) in the learner's own journey repository. Never merge the two learners' review queues.
