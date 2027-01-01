@@ -34,7 +34,7 @@ Take short breaks between blocks. The aim is focused learning, not uninterrupted
 
 ## Revision inside the six-hour day
 
-The 60-minute evidence block includes revision; do not add study hours. On normal days, use 20 minutes for active revision (10 minutes recalling yesterday's learning and 10 minutes on one due spaced-review concept) and 40 minutes for validation, evidence, explanation and status updates. On Days 7, 14, 21, 28, 35, 42, 49 and 56, use 40 minutes for weekly consolidation (15 minutes recall, 15 minutes mixed practice, 10 minutes explaining and identifying gaps) and 20 minutes for evidence/status.
+The 60-minute evidence block includes revision; do not add study hours. On normal days, use 20 minutes for active revision (10 minutes recalling yesterday's learning and 10 minutes on one due spaced-review concept) and 40 minutes for validation, evidence, explanation and status updates. On Days 7, 14, 21, 28, 35, 42, 49 and 56, use the full 60 minutes for weekly consolidation: 15 minutes cumulative recall, 20 minutes mixed practice, 15 minutes explanation/weak-area identification, and 10 minutes evidence plus review-queue update.
 
 Use review intervals of N+1, N+3, N+7, N+14 and N+30 as prompts, not five compulsory assignments. Review no more than two concepts in one day. Prioritise weak foundations; move lower-priority items forward rather than creating a backlog. Track Shravani and Kadambari separately.
 
