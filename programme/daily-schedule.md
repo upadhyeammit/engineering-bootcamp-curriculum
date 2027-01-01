@@ -24,14 +24,14 @@ The programme has **six focused study hours per day**. Revision and weekly conso
 
 ## Weekly consolidation
 
-On Days **7, 14, 21, 28, 35, 42, 49 and 56**, replace the normal 20-minute revision routine with this 40-minute consolidation:
+On Days **7, 14, 21, 28, 35, 42, 49 and 56**, use the full 60 minutes for weekly consolidation:
 
 - 15 minutes — cumulative recall without notes.
-- 15 minutes — mixed practice from earlier topics.
-- 10 minutes — explain one concept and identify a weak area.
-- 20 minutes — save evidence and update the individual review queue/status.
+- 20 minutes — mixed practice from earlier topics.
+- 15 minutes — explain one concept and identify a weak area.
+- 10 minutes — save a brief evidence note and update the individual review queue/status.
 
-This is a learning routine, not a second mandatory task. The one daily core task remains unchanged.
+This replaces the normal 20-minute revision + 40-minute evidence split. It is a learning routine, not a second mandatory task. The one daily core task remains unchanged.
 
 ## DSA practice routine
 
