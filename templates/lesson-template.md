@@ -1,5 +1,11 @@
 # Lesson: [Concept]
 
+## Workbook alignment
+
+- **Day:** [Workbook day]
+- **Subject block:** [Learn / Main lab / DSA / Secondary lab]
+- **Prerequisites:** [Only concepts already taught]
+
 ## Learning objective
 
 By the end of this lesson, I can:
@@ -30,27 +36,46 @@ Before running the example, what do you expect to happen?
 
 ## Guided practice
 
-[Steps the learner completes with support.]
+[One short supported practice. This prepares the learner for the mandatory task; it is not a second required deliverable.]
 
-## Modify
+## Mandatory core task
 
-Change one thing:
+<badge>Required</badge>
 
-[Modification task]
+**Task:** [One practice, problem, project, investigation, or demonstration—the best single task for proving this day's objective.]
 
-## Independent exercise
+**Deliverable:** [One clearly named artifact or observable result.]
 
-[Small task to complete without step-by-step instructions.]
+**Acceptance criteria:**
+- [Observable criterion]
+- [Observable criterion]
+- [Observable criterion]
+
+**Test cases / validation:** [Small set of inputs and expected outcomes, where applicable.]
+
+**Definition of done:** [What the learner must be able to run, show, and explain independently.]
+
+## Good to know
+
+- [Useful context that is not required to complete the core task.]
+
+## Optional practice
+
+- [Extra exercise or variation for learners who finish the mandatory task.]
+
+## Explore later
+
+- [Adjacent topic intentionally excluded from today's scope.]
+
+## Common mistakes
+
+- [Mistake and how to recognise it]
 
 ## Check your understanding
 
 1. [Question]
 2. [Question]
 3. [Question]
-
-## Common mistakes
-
-- [Mistake and how to recognise it]
 
 ## Reflection
 
