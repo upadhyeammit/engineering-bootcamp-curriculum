@@ -25,7 +25,7 @@ Everything else must be labelled separately as one of:
 
 Do not quietly turn optional work into an expectation. Do not require learners to complete every example, variation, reading link, or extension to mark the day complete.
 
-If the workbook lists several exercises across Python, DSA, Linux, networking, Git, SQL or secondary labs, select only one as the day's mandatory core task. Label every other exercise and lab as optional practice, good to know, or explore later. The 60-minute DSA block is a daily practice habit. The nine DSA milestone days are 4, 8, 11, 16, 18, 23, 27 and 29; on those days the selected DSA problem is the one mandatory core task and the other labs remain optional. On all other days, DSA practice continues but is not a separate daily deliverable. Keep the workbook, core-task map and DSA guide consistent.
+If the workbook lists several exercises across Python, DSA, Linux, networking, Git, SQL or secondary labs, select only one as the day's mandatory core task. Label every other exercise and lab as optional practice, good to know, or explore later. The 60-minute DSA block is a daily practice habit. The nine DSA milestone days are 4, 8, 11, 16, 18, 23, 27, 29 and 54; on those days the selected DSA problem is the one mandatory core task and the other labs remain optional. On all other days, DSA practice continues but is not a separate daily deliverable. Keep the workbook, core-task map and DSA guide consistent.
 
 ## Standard lesson flow
 
