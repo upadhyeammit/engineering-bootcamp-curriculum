@@ -4,6 +4,25 @@
 
 Learn to represent data, choose an appropriate approach, reason about correctness, and estimate how time and memory use grow as input size increases.
 
+## How DSA fits the programme
+
+The DSA block is scheduled every day for 60 minutes. Treat it as a consistent practice habit, not as a separate daily submission requirement. The workbook's DSA Problem Bank contains one progressive practice problem per day.
+
+Eight problems are selected as mandatory DSA milestones and become the day's **one mandatory core task**:
+
+| Day | Problem | Main idea |
+|---:|---|---|
+| 4 | Count vowels | String traversal and counting |
+| 8 | Valid palindrome (basic) | Normalisation and two pointers |
+| 11 | Two Sum | Dictionary/hash-map lookup |
+| 16 | Valid Parentheses | Stack |
+| 18 | Maximum Average Subarray I | Sliding window |
+| 23 | Build and print a linked list | Nodes and references |
+| 27 | Maximum Depth of Binary Tree | Recursive DFS and base case |
+| 29 | BFS traversal | Queue and visited set |
+
+On these days, the DSA problem is the only mandatory core task; the other subject exercises and secondary lab are optional reinforcement. On all other days, continue the daily DSA practice without creating another completion requirement. The remaining bank problems still matter as practice, spaced revision and mentor-selected remediation.
+
 ## Suggested progression
 
 1. Problem statements, examples, and constraints.
@@ -20,6 +39,15 @@ Learn to represent data, choose an appropriate approach, reason about correctnes
 12. Graph fundamentals and traversal.
 13. Basic time and space complexity.
 
+## Daily 60-minute problem-solving routine
+
+1. **10 min — Recall:** revisit a previous pattern or trace a short example.
+2. **10 min — Understand:** restate the problem, inputs, outputs and constraints; work through a small example.
+3. **30 min — Attempt:** implement independently and test normal and edge cases.
+4. **10 min — Explain:** describe correctness and time/space complexity; record one uncertainty.
+
+If the learner is stuck, ask for a hint rather than copying a solution. Use the remaining time to understand and test one small part.
+
 ## Problem-solving routine
 
 1. Restate the problem.
@@ -31,10 +59,6 @@ Learn to represent data, choose an appropriate approach, reason about correctnes
 7. Explain time and space complexity.
 8. Consider an improvement only after correctness is established.
 
-## Important expectations
-
-Do not begin by memorising patterns. Learners should understand the data structure, trace the algorithm, and explain why it produces the expected result.
-
 ## Evidence
 
-Store each independent solution as a Python file with a clear problem description, examples, and tests. Notebooks may be used for visual exploration, but should not be the only record of a solution.
+Store each independent solution as a Python file with a clear problem description, examples, and tests. Notebooks may be used for visual exploration, but should not be the only record of a solution. A separate submission is required only when the problem is one of the eight milestone core tasks or when the mentor explicitly selects it for assessment.
