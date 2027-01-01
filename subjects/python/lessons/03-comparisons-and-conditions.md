@@ -74,7 +74,7 @@ else:
     print("Review the fundamentals")
 ```
 
-Python checks conditions from top to bottom and runs the first matching block. Order matters. Use the exact grade bands supplied in the workbook for today's task.
+Python checks conditions from top to bottom and runs the first matching block. Order matters. Use these exact workbook grade bands: 90–100 = A, 75–89 = B, 60–74 = C, 40–59 = D, and below 40 = F. Reject marks below 0 or above 100.
 
 ## Mandatory core task — Grade calculator
 
@@ -87,7 +87,7 @@ Create `grade_calculator.py`.
 
 ### Acceptance checks
 
-Test marks at the boundaries: 0, 39, 40, 59, 60, 74, 75, 89, 90 and 100. Each input must produce the grade specified by the workbook. Be prepared to explain why the order of the conditions matters.
+Test marks at the boundaries: -1, 0, 39, 40, 59, 60, 74, 75, 89, 90, 100 and 101. The values -1 and 101 must be rejected. The valid values must map as follows: 0 and 39 → F; 40 and 59 → D; 60 and 74 → C; 75 and 89 → B; 90 and 100 → A. Be prepared to explain why the order of the conditions matters.
 
 ## Optional practice — Eligibility check
 
