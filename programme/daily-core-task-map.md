@@ -57,7 +57,7 @@ This map mirrors the workbook's **one mandatory core task per day** rule. There 
 | 51 | Open source | Inspect one shortlisted repository and document how to test and contribute. |
 | 52 | Open source | Reproduce a small issue or documentation defect in the selected open-source repository, implement a scoped fix/test/doc change and submit a PR. |
 | 53 | Integration | Build inventory_import to validate a CSV and import valid rows into PostgreSQL. |
-| 54 | Interview preparation | Complete the timed Python revision tasks and explain the listed concepts. |
+| 54 | DSA / strings | Implement DSA Bank Day 54: find the first occurrence of a substring; explain the scan and compare with Python's find(). |
 | 55 | Interview preparation | Complete the Linux troubleshooting drill using read-only inspection. |
 | 56 | Networking / integrated trace | Trace a browser request to https://example.com through DNS, routing, TCP, TLS and HTTP, then collect local evidence using dig, ip route, ss and curl. |
 | 57 | Interview preparation / SQL | Complete the SQL interview exercise set using the employee/department dataset. |
@@ -67,7 +67,7 @@ This map mirrors the workbook's **one mandatory core task per day** rule. There 
 
 ## DSA milestone days
 
-The eight mandatory DSA milestones are Days **4, 8, 11, 16, 18, 23, 27 and 29**. They are deliberately spread across strings, two pointers, hash maps, stacks, sliding windows, linked lists, trees and graphs. The remaining DSA bank problems still provide daily practice; they are not all mandatory submissions.
+The eight mandatory DSA milestones are Days **4, 8, 11, 16, 18, 23, 27, 29 and 54**. They are deliberately spread across strings, two pointers, hash maps, stacks, sliding windows, linked lists, trees and graphs. The remaining DSA bank problems still provide daily practice; they are not all mandatory submissions.
 
 On a DSA milestone day, that DSA problem is the only mandatory core task. The other subject exercise and secondary lab remain useful optional reinforcement. This is intentional: the programme keeps one completion target per day rather than creating a second mandatory task.
 
