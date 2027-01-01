@@ -15,9 +15,9 @@
 
 | Day | Mandatory core task | Subject guide | Supporting asset target | Status after initial pilot work |
 |---:|---|---|---|---|
-| 1 | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. | `subjects/python/README.md` | Existing Python lesson(s): 01 + 02; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
-| 2 | Build a grade calculator for one mark using the documented grade bands. | `subjects/python/README.md` | Existing Python lesson(s): 03; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
-| 3 | Build a multiplication-table program for a number from 1 through 10. | `subjects/python/README.md` | Existing Python lesson(s): 04; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
+| 1 | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. | `subjects/python/README.md` | Existing lessons 01 + 02; mandatory calculator exercise is in Lesson 01 | Existing lesson; learner dry-run pending |
+| 2 | Build a grade calculator for one mark using the documented grade bands. | `subjects/python/README.md` | Existing Lesson 03 includes the grade-calculator task | Existing lesson; learner dry-run pending |
+| 3 | Build a multiplication-table program for a number from 1 through 10. | `subjects/python/README.md` | Existing Lesson 04 includes the multiplication-table task | Existing lesson; learner dry-run pending |
 | 4 | Implement DSA Bank Day 4: a case-insensitive vowel counter. | `subjects/dsa/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 5 | Build a dictionary-based phonebook with add, find and update operations. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 6 | Read the supplied students.csv and print the average marks. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
@@ -89,7 +89,7 @@ A supporting asset is complete only when it includes:
 7. A mentor note covering likely misconceptions, hints and safety boundaries.
 8. A verified run on the intended Fedora/Python/PostgreSQL environment, as applicable.
 
-## Checkpoint 1 findings
+## Checkpoint 1 baseline findings (before the pilot work)
 
 - All eight subject overview README files exist.
 - Python has four detailed lesson files and two notebooks; the first three workbook days have relevant lesson coverage, but their task-specific labs still need verification.
