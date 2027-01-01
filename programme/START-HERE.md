@@ -51,7 +51,7 @@ When the two learners work together, alternate these roles:
 - **Driver:** controls the keyboard and explains actions while working.
 - **Navigator:** reads the task, asks questions, checks assumptions, and records observations.
 
-Swap roles regularly. Both learners must independently reproduce important exercises. Shared discussion is encouraged; copying another learner's solution is not.
+Swap roles regularly. Both learners must independently reproduce important exercises. Shared discussion is encouraged; copying another learner's solution is not. The workbook's daily task instructions take precedence for the exact role-swap interval.
 
 ## Evidence of learning
 
@@ -67,9 +67,16 @@ For meaningful tasks, record:
 
 Evidence can be a source file, notebook, terminal transcript with sensitive information removed, diagram, short explanation, or reflection.
 
+## AI-use rule
+
+- Attempt the task independently for 20 minutes before asking AI for help.
+- Ask for a hint, explanation, or critique rather than a complete solution.
+- Implement the solution yourself, run the required tests, and use AI feedback to improve it.
+- Do not use AI during timed assessments or mock interviews.
+
 ## Safety rules
 
-- Do not run commands with `sudo` unless the task explicitly requires it and the mentor has explained the effect.
+- During the first three weeks, do not run commands with `sudo` unless the task explicitly requires it and the mentor is present. After that, still use `sudo` only when the task requires it and the mentor has explained the effect.
 - Do not run commands copied from the internet without understanding their purpose.
 - Do not use destructive commands such as recursive deletion or disk-formatting commands as experiments.
 - Do not expose passwords, access tokens, SSH private keys, or recovery codes in notebooks, screenshots, terminal logs, or Git.
