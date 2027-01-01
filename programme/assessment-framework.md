@@ -52,7 +52,7 @@ A gate should identify exactly what needs to improve and how it will be practise
 ## Alignment with the daily core-task rule
 
 - Each study day has exactly one mandatory core task across all subjects and blocks. Use the workbook's daily core-task entry as the authoritative selection.
-- Gate evidence should be drawn from completed mandatory core tasks and the explicitly named checkpoint assessment. The DSA block is daily practice, but only the eight milestone problems (Days 4, 8, 11, 16, 18, 23, 27 and 29) are mandatory core tasks. Do not quietly make other DSA problems, secondary labs, or extra examples prerequisites for passing a gate.
+- Gate evidence should be drawn from completed mandatory core tasks and the explicitly named checkpoint assessment. The DSA block is daily practice, but only the nine milestone problems (Days 4, 8, 11, 16, 18, 23, 27, 29 and 54) are mandatory core tasks. Do not quietly make other DSA problems, secondary labs, or extra examples prerequisites for passing a gate.
 - A gate may assess a skill that was practised in an earlier mandatory core task. Check that the skill was introduced before the gate date; never assess a topic before it appears in the programme sequence.
 - Where a gate requires a broader integrated demonstration, name that demonstration explicitly and provide a fair opportunity to practise the component skills first.
 - Record optional practice separately as enrichment or additional evidence, not as a hidden completion condition. Revision is timeboxed inside the existing evidence block and is not a second daily deliverable.
