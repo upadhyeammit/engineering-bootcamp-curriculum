@@ -30,7 +30,7 @@ The workbook allocates approximately six focused hours per day:
 
 Take short breaks between blocks. The aim is focused learning, not uninterrupted screen time.
 
-**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook. The DSA and secondary-lab blocks are optional reinforcement unless that day's core-task entry selects one of them. Complete the core task first; use remaining time for the other practice.
+**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook and mirrored in the [60-day mandatory core task map](daily-core-task-map.md). The DSA and secondary-lab blocks are optional reinforcement unless that day's core-task entry selects one of them. Complete the core task first; use remaining time for the other practice.
 
 ## The learning loop
 
