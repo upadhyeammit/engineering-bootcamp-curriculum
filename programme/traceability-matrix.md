@@ -97,6 +97,27 @@ A supporting asset is complete only when it includes:
 - Linux/Fedora, Bash, networking, Git/GitHub, PostgreSQL/SQL and open-source have overview guides; detailed lesson packs, datasets and lab assets remain to be built.
 - Dedicated mentor guidance, detailed mock-interview materials and verified student journey repositories remain outstanding.
 
+## Fixture and dependency inventory
+
+The workbook's Traceability Matrix includes a day-by-day fixture column. The following are the high-priority assets that must be created before the related labs can be run:
+
+| Days | Required fixture or dependency |
+|---|---|
+| 6 | `students.csv` with five rows and a verified average. |
+| 13 | Sample log containing blank, normal and ERROR lines. |
+| 14–15 | Student records with tie cases; a buggy Python script and a separate logging exercise. |
+| 20–21, 26 | Nested practice files and disposable directories/files for safe search, permissions and backup checks. |
+| 29 | Five-node graph with a cycle and disconnected vertex, plus expected BFS order. |
+| 34–35, 58 | Disposable Git repositories; later, a shared collaboration scenario with a seeded conflict and PR review. |
+| 40–45 | Product, sales, employee/department, denormalised order and synthetic events datasets with verified expected results. |
+| 47–48 | Training PostgreSQL contacts/search schema and safe parameter-binding/security test inputs. |
+| 49–50 | CSV input, messy starter script and eight tests. |
+| 51–52 | Curated beginner-friendly open-source shortlist and a reproducible small contribution target. |
+| 53 | Inventory CSV including negative quantity and duplicate SKU cases, plus a disposable database. |
+| 55, 57 | Sample system log and fresh SQL interview dataset with 12 query prompts. |
+
+These fixtures are not considered available merely because the workbook calls them “supplied”. At Checkpoint 1, the repository audit found no populated labs directory or corresponding fixture bundle. Each asset must be committed and its expected output independently checked before the task is marked ready.
+
 ## Next execution order
 
 1. Review the day-by-day mappings and resolve any scope/prerequisite gaps.
@@ -104,4 +125,4 @@ A supporting asset is complete only when it includes:
 3. Dry-run the pilot with a beginner lens; fix confusing instructions before scaling the pattern to later days.
 4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit.
 
-The detailed row-level fields (exact workbook scope, acceptance text and evidence) are maintained in the workbook’s **Traceability Matrix** sheet.
+The detailed row-level fields (exact workbook scope, acceptance text, evidence, DSA milestone preparation and fixture dependencies) are maintained in the workbook’s **Traceability Matrix** sheet.
