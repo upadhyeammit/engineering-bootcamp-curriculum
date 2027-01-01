@@ -13,6 +13,7 @@ Work through the lessons in order. Each lesson follows the programme learning lo
 | [01](lessons/01-running-python-and-values.md) | Running Python, values, types, and expressions | Small arithmetic and type-inspection program |
 | [02](lessons/02-variables-input-and-conversion.md) | Variables, input, output, and conversion | Personalised input/output program |
 | [03](lessons/03-comparisons-and-conditions.md) | Comparisons, Boolean logic, and conditions | Simple decision program |
+| [04](lessons/04-loops-and-repetition.md) | Loops and repetition | Running-total and input-loop exercises |
 
 The first guided notebook is [01 — Running Python and Values](notebooks/01-running-python-and-values.ipynb).
 
