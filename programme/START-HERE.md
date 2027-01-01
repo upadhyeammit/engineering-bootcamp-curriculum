@@ -24,13 +24,13 @@ The workbook allocates approximately six focused hours per day:
 
 1. Learn — 90 minutes.
 2. Main practical lab — 90 minutes.
-3. DSA practice — 60 minutes (daily habit; one of eight milestone problems is the day's core task).
+3. DSA practice — 60 minutes (daily habit; one of nine milestone problems is the day's core task).
 4. Secondary lab — 60 minutes.
 5. Evidence, recall, and reflection — 60 minutes.
 
 Take short breaks between blocks. The aim is focused learning, not uninterrupted screen time.
 
-**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook and mirrored in the [60-day mandatory core task map](daily-core-task-map.md). The DSA block is a daily practice habit, not a separate submission requirement. On Days 4, 8, 11, 16, 18, 23, 27 and 29, the DSA problem is the day's one mandatory core task. On other days, use the DSA block for practice and reinforcement. The secondary-lab block is optional unless the day's core-task entry selects it. Complete the one core task first; use remaining time for other practice.
+**Important:** The five blocks are a learning schedule, not five separate completion requirements. Each day has exactly one mandatory core task across the whole schedule, identified in the workbook and mirrored in the [60-day mandatory core task map](daily-core-task-map.md). The DSA block is a daily practice habit, not a separate submission requirement. On Days 4, 8, 11, 16, 18, 23, 27, 29 and 54, the DSA problem is the day's one mandatory core task. On other days, use the DSA block for practice and reinforcement. The secondary-lab block is optional unless the day's core-task entry selects it. Complete the one core task first; use remaining time for other practice.
 
 ## Revision inside the six-hour day
 
