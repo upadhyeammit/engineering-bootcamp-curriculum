@@ -67,7 +67,7 @@ This map mirrors the workbook's **one mandatory core task per day** rule. There 
 
 ## DSA milestone days
 
-The eight mandatory DSA milestones are Days **4, 8, 11, 16, 18, 23, 27, 29 and 54**. They are deliberately spread across strings, two pointers, hash maps, stacks, sliding windows, linked lists, trees and graphs. The remaining DSA bank problems still provide daily practice; they are not all mandatory submissions.
+The nine mandatory DSA milestones are Days **4, 8, 11, 16, 18, 23, 27, 29 and 54**. They are deliberately spread across strings, two pointers, hash maps, stacks, sliding windows, linked lists, trees and graphs. The remaining DSA bank problems still provide daily practice; they are not all mandatory submissions.
 
 On a DSA milestone day, that DSA problem is the only mandatory core task. The other subject exercise and secondary lab remain useful optional reinforcement. This is intentional: the programme keeps one completion target per day rather than creating a second mandatory task.
 
