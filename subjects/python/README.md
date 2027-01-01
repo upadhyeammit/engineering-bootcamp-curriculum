@@ -6,7 +6,7 @@ Write small, readable Python programs; understand what each part does; and debug
 
 ## How this module fits the 60-day workbook
 
-The workbook is the source of truth for the daily order, exact deliverables, test inputs, and Definition of Done. These lesson notes and notebooks support the Learn and Explain block; they do not replace the day's hands-on lab, DSA task, Fedora/Linux task, or evidence requirements.
+The workbook is the source of truth for the daily order and the one mandatory core task per day. The core task is the only required deliverable for that day; all other exercises and subject blocks must be labelled as optional practice, Good to know, or Explore later. Lesson notes and notebooks support learning and practice, but must not quietly create extra completion requirements. Keep the workbook and repository aligned.
 
 | Workbook day | Daily focus | Supporting material in this repository |
 |---|---|---|
