@@ -4,7 +4,21 @@
 
 Write small, readable Python programs; understand what each part does; and debug common errors without relying on copied solutions.
 
-## Suggested progression
+## Beginner foundations module
+
+Work through the lessons in order. Each lesson follows the programme learning loop: understand, observe, predict, reproduce, modify, apply, and explain. Do not rush because an example ran successfully.
+
+| Lesson | Topic | Evidence |
+|---|---|---|
+| [01](lessons/01-running-python-and-values.md) | Running Python, values, types, and expressions | Small arithmetic and type-inspection program |
+| [02](lessons/02-variables-input-and-conversion.md) | Variables, input, output, and conversion | Personalised input/output program |
+| [03](lessons/03-comparisons-and-conditions.md) | Comparisons, Boolean logic, and conditions | Simple decision program |
+
+The first guided notebook is [01 — Running Python and Values](notebooks/01-running-python-and-values.ipynb).
+
+For each lesson: read the notes, complete the notebook when provided, save independent work as `.py` files in the learner's journey repository, and explain the result to the mentor.
+
+## Full subject progression
 
 1. Running Python and using the interpreter.
 2. Values, types, variables, and expressions.
@@ -31,7 +45,7 @@ Write small, readable Python programs; understand what each part does; and debug
 
 ## Notebook use
 
-Use Jupyter notebooks for guided exploration and visualising state changes. Use normal `.py` files for complete programs and DSA solutions.
+Use Jupyter notebooks for guided exploration and visualising intermediate results. Use normal `.py` files for complete programs, reusable code, and DSA solutions. A notebook is a learning aid, not a substitute for understanding or writing ordinary Python programs.
 
 ## Evidence
 
