@@ -62,4 +62,4 @@ If the learner is stuck, ask for a hint rather than copying a solution. Use the 
 
 ## Evidence
 
-Store each independent solution as a Python file with a clear problem description, examples, and tests. Notebooks may be used for visual exploration, but should not be the only record of a solution. A separate submission is required only when the problem is one of the eight milestone core tasks or when the mentor explicitly selects it for assessment.
+Store each independent solution as a Python file with a clear problem description, examples, and tests. Notebooks may be used for visual exploration, but should not be the only record of a solution. A separate submission is required only when the problem is one of the nine milestone core tasks or when the mentor explicitly selects it for assessment.
