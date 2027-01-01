@@ -13,9 +13,9 @@ The workbook is the source of truth for the daily order and the one mandatory co
 | 1 | Python execution, values, expressions, strings, variables, input and conversion | Lessons [01](lessons/01-running-python-and-values.md) and [02](lessons/02-variables-input-and-conversion.md); [Notebook 01](notebooks/01-running-python-and-values.ipynb) |
 | 2 | Boolean logic and conditionals | Lesson [03](lessons/03-comparisons-and-conditions.md) |
 | 3 | Loops and repetition | Lesson [04](lessons/04-loops-and-repetition.md); [Notebook 04](notebooks/04-loops-and-repetition.ipynb) |
-| 4 | Strings and text processing | Planned next lesson |
-| 5 | Lists, tuples, sets and dictionaries | Planned next lesson |
-| 6 | Files, CSV and JSON | Planned next lesson |
+| 4 | DSA string traversal and counting (Python string methods support the DSA core task) | [DSA string traversal lesson](../dsa/lessons/01-string-traversal-and-counting.md) |
+| 5 | Lists, tuples, sets and dictionaries | [Lesson 05](lessons/05-collections-and-dictionaries.md) |
+| 6 | Files, CSV and JSON | [Lesson 06](lessons/06-files-csv-and-json.md); [students.csv fixture](../../labs/data/students.csv) |
 
 The day mapping follows the workbook's first six Python days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day.
 
