@@ -9,7 +9,7 @@ The programme has **six focused study hours per day**. Revision and weekly conso
 | 08:50–09:05 | 15 min | Break | Step away from the screen. |
 | 09:05–10:35 | 90 min | B — Main lab | Follow the numbered steps, create the named files, run tests and fix defects. |
 | 10:35–10:50 | 15 min | Break | Step away from the screen. |
-| 10:50–11:50 | 60 min | C — DSA practice | 10 min recall, 10 min understand/trace, 30 min attempt, 10 min test/explain/complexity. Daily habit; only the eight milestone days make DSA the day's mandatory core task. |
+| 10:50–11:50 | 60 min | C — DSA practice | 10 min recall, 10 min understand/trace, 30 min attempt, 10 min test/explain/complexity. Daily habit; only the nine milestone days make DSA the day's mandatory core task. |
 | 11:50–12:00 | 10 min | Break | Short break. |
 | 12:00–13:00 | 60 min | D — Secondary lab | Complete the day's Linux, networking, Git or SQL practice. It is optional unless selected as the day's single core task. |
 | 13:00–13:30 | 30 min | Lunch | Not counted as study. |
@@ -35,7 +35,7 @@ This replaces the normal 20-minute revision + 40-minute evidence split. It is a 
 
 ## DSA practice routine
 
-Use the DSA block consistently: recall a previous pattern, understand and trace today's problem, attempt independently, test edge cases, then explain correctness and time/space complexity. The learner should attempt first and ask for hints rather than complete solutions. Eight milestone problems are mandatory core tasks; the rest of the bank supports practice and revision.
+Use the DSA block consistently: recall a previous pattern, understand and trace today's problem, attempt independently, test edge cases, then explain correctness and time/space complexity. The learner should attempt first and ask for hints rather than complete solutions. Nine milestone problems are mandatory core tasks; the rest of the bank supports practice and revision.
 
 ## Mentor demonstration
 
