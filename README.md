@@ -18,9 +18,9 @@ The programme builds practical foundations in Python, data structures and algori
 1. Read [Programme Start Here](programme/START-HERE.md).
 2. Review the [teaching method](programme/teaching-method.md) and [daily schedule](programme/daily-schedule.md).
 3. Understand the [revision system](programme/revision-system.md).
-3. Follow the relevant setup guides in [getting-started](getting-started/).
-4. Use the subject guides in [subjects](subjects/) alongside the daily workbook.
-5. Record work, questions, mistakes, and reflections in each student's own repository.
+4. Follow the relevant setup guides in [getting-started](getting-started/).
+5. Use the subject guides in [subjects](subjects/) alongside the daily workbook.
+6. Record work, questions, mistakes, and reflections in each student's own repository, using the [individual revision-log template](templates/revision-log-template.md).
 
 ## Learning principle
 
