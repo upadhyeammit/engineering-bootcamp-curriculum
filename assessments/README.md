@@ -1,0 +1,12 @@
+# Assessments
+
+Use assessments to establish what each learner can do independently and what needs reinforcement.
+
+## Checkpoint types
+- **Recall:** explain a concept without notes.
+- **Practical:** complete a small task.
+- **Variation:** adapt the task to a changed requirement.
+- **Debugging:** investigate an error and explain the cause.
+- **Communication:** describe the approach and trade-offs.
+
+Assess learners individually. Record evidence, mastery level, and a specific next step. A completed task is not automatically proof of mastery.
