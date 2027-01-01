@@ -8,7 +8,7 @@ Learn to represent data, choose an appropriate approach, reason about correctnes
 
 The DSA block is scheduled every day for 60 minutes. Treat it as a consistent practice habit, not as a separate daily submission requirement. The workbook's DSA Problem Bank contains one progressive practice problem per day.
 
-Eight problems are selected as mandatory DSA milestones and become the day's **one mandatory core task**:
+Nine problems are selected as mandatory DSA milestones and become the day's **one mandatory core task**:
 
 | Day | Problem | Main idea |
 |---:|---|---|
@@ -20,6 +20,7 @@ Eight problems are selected as mandatory DSA milestones and become the day's **o
 | 23 | Build and print a linked list | Nodes and references |
 | 27 | Maximum Depth of Binary Tree | Recursive DFS and base case |
 | 29 | BFS traversal | Queue and visited set |
+| 54 | Find the first occurrence of a substring | String scanning and first-match behaviour |
 
 On these days, the DSA problem is the only mandatory core task; the other subject exercises and secondary lab are optional reinforcement. On all other days, continue the daily DSA practice without creating another completion requirement. The remaining bank problems still matter as practice, spaced revision and mentor-selected remediation.
 
