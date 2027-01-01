@@ -8,6 +8,7 @@
 - The workbook remains authoritative for the daily order, exact task, prerequisites, validation inputs, acceptance criteria and learner evidence.
 - This matrix maps the canonical daily core-task list to curriculum assets. A target path marked planned is not an existing file.
 - Each day has exactly one mandatory core task. Other subject exercises and DSA practice remain optional/reinforcement unless selected as the core task.
+- On DSA milestone days, use the workbook's DSA block prompt as the preparation for that day's DSA core task. The separate `Learn first` field describes the primary subject block and should not be treated as the DSA prerequisite on those days.
 - Build and test the teaching asset before changing its status from planned/gap to complete.
 
 ## Day-by-day mapping
