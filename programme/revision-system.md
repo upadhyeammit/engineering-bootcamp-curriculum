@@ -1,35 +1,61 @@
 # Revision System
 
-## Why revision is scheduled
+## Purpose
 
-A concept that works once may be forgotten. Revisit important ideas after a gap and ask the learner to retrieve them from memory before looking at notes.
+Revision is part of the six-hour programme, not extra homework. It helps learners retrieve concepts without notes, retain earlier skills and notice gaps before those gaps block later work.
 
-## Suggested review intervals
+## Time budget inside the existing schedule
 
-Use the workbook's review time to revisit concepts approximately:
+The 13:30–14:30 Evidence and Recall block remains 60 minutes.
 
-- N+1: the next day.
-- N+3: three days after the first lesson.
+**Normal days**
+- 10 minutes: recall yesterday's concept from memory (N+1).
+- 10 minutes: review one due concept from the spaced-review queue.
+- 40 minutes: validate the day's core task, save evidence, explain the result and update status.
+
+**Weekly consolidation days: 7, 14, 21, 28, 35, 42, 49 and 56**
+- 15 minutes: cumulative recall without notes.
+- 15 minutes: mixed practice using earlier concepts.
+- 10 minutes: explain one concept aloud and identify a weak area.
+- 20 minutes: save evidence, update status and plan the next review.
+
+Weekly consolidation replaces the normal 20-minute revision routine; it does not add time or create another mandatory task. The day's single core task remains the only daily completion requirement.
+
+## Spaced-review intervals
+
+Use these as prompts from the first-learning day:
+
+- N+1: next day.
+- N+3: three days later.
 - N+7: one week later.
 - N+14: two weeks later.
 - N+30: about a month later.
 
-These are practical prompts, not rigid deadlines. If a learner struggles, shorten the interval.
+They are not five separate assignments. A review can be a short recall prompt, a tiny reconstruction, or a changed example. If a learner cannot retrieve the concept, shorten the interval. If the concept is secure, move on.
+
+## Prevent revision overload
+
+- Review at most **two concepts per day**: yesterday's recall plus one due item.
+- Prioritise foundational, frequently used and weak concepts.
+- If several items are due, select the highest-impact one and move the rest forward; do not create a catch-up marathon.
+- Do not force N+30 reviews for topics introduced too late in the 60-day programme.
+- The final seven days emphasise cumulative revision, assessments and interview readiness rather than introducing major new topics.
+- Keep the review queue individual. Shravani and Kadambari may need different concepts and intervals.
 
 ## How to revise
 
-A review should be short and active:
-
 1. Explain the idea from memory.
-2. Recreate a small example without looking at the original.
+2. Recreate a small example without looking at notes.
 3. Solve a slightly different question.
 4. Check the result.
-5. Note what was forgotten or misunderstood.
+5. Record what was forgotten and the next useful review date.
 
-## What to revisit
+A review should be active, brief and focused. Re-reading notes alone is not sufficient.
 
-Prioritise concepts that are foundational, frequently used, or previously difficult. Examples include Python control flow, functions, lists and dictionaries, tracing loops, command-line navigation, file permissions, Git commits, SQL filtering and joins, and algorithm complexity.
+## What to prioritise
 
-## Revision evidence
+Examples include Python values, control flow, functions, lists and dictionaries; DSA tracing and common patterns; terminal navigation, paths, permissions and processes; Bash quoting and file checks; DNS, routing, TCP and HTTP; Git commits, branches and conflict resolution; SQL filtering, joins, constraints and transactions; and explaining one's own projects.
 
-Record the date, concept, level of help required, and next review date in the learner's own journey repository or workbook.
+## Evidence and tracking
+
+Record learner, concept, first-learning day, review dates, last review, next review, help level (0–3), and a short note about the gap or next action. Use the workbook's Revision Tracker or the learner's own journey repository. Never merge the two learners' review queues.
