@@ -1,0 +1,106 @@
+# Curriculum Traceability Matrix
+
+**Baseline:** Checkpoint 1 — 2 January 2027  
+**Purpose:** connect every workbook day’s single mandatory core task to the curriculum guide and the teaching/lab asset that must support it.
+
+## Rules
+
+- The workbook remains authoritative for the daily order, exact task, prerequisites, validation inputs, acceptance criteria and learner evidence.
+- This matrix maps the canonical daily core-task list to curriculum assets. A target path marked planned is not an existing file.
+- Each day has exactly one mandatory core task. Other subject exercises and DSA practice remain optional/reinforcement unless selected as the core task.
+- Build and test the teaching asset before changing its status from planned/gap to complete.
+
+## Day-by-day mapping
+
+| Day | Mandatory core task | Subject guide | Supporting asset target | Checkpoint 1 status |
+|---:|---|---|---|---|
+| 1 | Build a two-number, four-operation calculator using input, float conversion, variables and arithmetic. No conditional logic yet. | `subjects/python/README.md` | Existing Python lesson(s): 01 + 02; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
+| 2 | Build a grade calculator for one mark using the documented grade bands. | `subjects/python/README.md` | Existing Python lesson(s): 03; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
+| 3 | Build a multiplication-table program for a number from 1 through 10. | `subjects/python/README.md` | Existing Python lesson(s): 04; task-specific lab to add | Partial: relevant lesson exists; verify/add runnable task lab |
+| 4 | Implement DSA Bank Day 4: a case-insensitive vowel counter. | `subjects/python/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 5 | Build a dictionary-based phonebook with add, find and update operations. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 6 | Read the supplied students.csv and print the average marks. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 7 | Create math utility functions and import/call them from a separate program. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 8 | Implement DSA Bank Day 8: valid palindrome using normalisation and two pointers. | `subjects/python/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 9 | Create and use a small texttools package. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 10 | Build a command-line division program handling invalid input and division by zero separately. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 11 | Implement DSA Bank Day 11: Two Sum, explaining brute force before the dictionary approach. | `subjects/python/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 12 | Implement the OOP notification example: a base Notifier, EmailNotifier and ConsoleNotifier, and an AlertService that receives a Notifier. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 13 | Write generators for non-empty log lines and lines containing ERROR. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 14 | Produce the top three student records with the specified sort and tie-break rules. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 15 | Debug the supplied script with pdb and add useful logging to a second script. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 16 | Implement DSA Bank Day 16: Valid Parentheses using a stack. | `subjects/python/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 17 | Create a project virtual environment, install pytest, build calculator.py and a test suite with at least ten cases, and record pytest in requirements.txt. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 18 | Implement DSA Bank Day 18: Maximum Average Subarray I using a sliding window. | `subjects/python/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 19 | Navigate the filesystem using pwd, ls, cd and Home-relative paths. | `subjects/linux-fedora/README.md` | Linux/Fedora lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 20 | Build a find/grep pipeline to locate matching text in supplied practice files. | `subjects/linux-fedora/README.md` | Linux/Fedora lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 21 | Demonstrate file permissions using a disposable practice directory. | `subjects/linux-fedora/README.md` | Linux/Fedora lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 22 | Inspect a process and safely stop a disposable process started by the learner. | `subjects/linux-fedora/README.md` | Linux/Fedora lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 23 | Implement DSA Bank Day 23: build and print a linked list, including empty and one-node cases. | `subjects/dsa/README.md` | DSA linked-list lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 24 | Inspect a running service and its logs without changing configuration. | `subjects/linux-fedora/README.md` | Linux/Fedora lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 25 | Create system_summary.sh to report basic host and disk information. | `subjects/shell-scripting/README.md` | Bash lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 26 | Build backup_check.sh with directory validation, file counting and large-file reporting. | `subjects/shell-scripting/README.md` | Bash lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 27 | Implement DSA Bank Day 27: maximum depth of a binary tree using recursive DFS. | `subjects/dsa/README.md` | DSA trees/graphs lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 28 | Use Fedora networking tools to identify interfaces, addresses, route and neighbour information. | `subjects/networking/README.md` | Networking lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 29 | Implement DSA Bank Day 29: BFS traversal using a queue and visited set. | `subjects/dsa/README.md` | DSA trees/graphs lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 30 | Investigate A, AAAA and MX records for example.com using getent and dig. | `subjects/networking/README.md` | Networking lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 31 | Start a local HTTP server and inspect its socket and client request. | `subjects/networking/README.md` | Networking lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 32 | Use curl to inspect an HTTPS response, headers, status and timing. | `subjects/networking/README.md` | Networking lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 33 | Create a repository, stage selected files and make two separate commits. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 34 | Create and verify .gitignore rules, then restore a disposable file. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 35 | Create a feature branch and merge it into main. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 36 | Connect a local Git repository to GitHub using an SSH remote, push main, then fetch and pull a change made on GitHub. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 37 | Complete a small pull-request review cycle with a partner. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 38 | Practise rebase, stash/pop and revert in a disposable repository. | `subjects/git-github/README.md` | Git/GitHub lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 39 | Prepare a local training database and verify psql and the service. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 40 | Create the supplied product table and write SELECT queries using filtering and sorting. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 41 | Create a sales table and write aggregate and GROUP BY queries. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 42 | Create department and employee tables and demonstrate INNER and LEFT JOIN. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 43 | Use subqueries, EXISTS and NOT EXISTS for the supplied questions. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 44 | Redesign the supplied denormalised order table into customer, product, orders and order_item tables with constraints; demonstrate a transaction. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 45 | Use EXPLAIN, an index and window functions on the supplied events table. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 46 | Back up the training database and restore into a disposable database. | `subjects/postgresql-sql/README.md` | PostgreSQL/SQL lesson, dataset and lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 47 | Insert and select contacts using Psycopg parameter binding. | `subjects/postgresql-sql/README.md + subjects/python/README.md` | Python–PostgreSQL integration lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 48 | Build safe_search.py using parameterised SQL for name search and a fixed allow-list for sort fields. | `subjects/postgresql-sql/README.md + subjects/python/README.md` | Python–PostgreSQL integration lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 49 | Build csv_stats as a command-line project that reports row count, mean and top N rows. | `subjects/python/README.md` | Python CLI project lesson/lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 50 | Refactor the supplied CSV script, add tests and exchange a review. | `programme/teaching-method.md` | Refactoring and peer-review lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 51 | Inspect one shortlisted repository and document how to test and contribute. | `subjects/open-source/README.md` | Open-source contribution lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 52 | Reproduce a small issue or documentation defect in the selected open-source repository, implement a scoped fix/test/doc change and submit a PR. | `subjects/open-source/README.md` | Open-source contribution lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 53 | Build inventory_import to validate a CSV and import valid rows into PostgreSQL. | `projects/README.md` | Inventory import project — planned | Gap: subject overview exists; detailed asset not yet present |
+| 54 | Implement DSA Bank Day 54: find the first occurrence of a substring; explain the scan and compare with Python's find(). | `subjects/dsa/README.md` | DSA substring-search lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 55 | Complete the Linux troubleshooting drill using read-only inspection. | `subjects/linux-fedora/README.md` | Linux troubleshooting assessment lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 56 | Trace a browser request to https://example.com through DNS, routing, TCP, TLS and HTTP, then collect local evidence using dig, ip route, ss and curl. | `subjects/networking/README.md` | End-to-end network trace lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 57 | Complete the SQL interview exercise set using the employee/department dataset. | `subjects/postgresql-sql/README.md` | SQL interview exercise pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 58 | Complete the Git/GitHub collaboration exercise including conflict, PR review, merge and revert. | `subjects/git-github/README.md` | Git collaboration assessment lab — planned | Gap: subject overview exists; detailed asset not yet present |
+| 59 | Complete Mock Technical Interview 1 as one integrated assessment. | `programme/assessment-framework.md` | Mock interview/final readiness pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 60 | Complete the final independent readiness assessment across SQL, Git, Fedora and portfolio explanation. | `programme/assessment-framework.md` | Mock interview/final readiness pack — planned | Gap: subject overview exists; detailed asset not yet present |
+
+## Asset completion standard
+
+A supporting asset is complete only when it includes:
+
+1. Plain-language learning objective and the concepts the learner should understand first.
+2. Prerequisites and setup steps that match the workbook sequence.
+3. A short explanation and worked example appropriate for a beginner.
+4. Exact lab instructions, sample inputs/data/files and expected outputs.
+5. The workbook’s acceptance checks, plus normal, boundary and failure cases where relevant.
+6. A clear evidence item to save in the learner’s journey repository.
+7. A mentor note covering likely misconceptions, hints and safety boundaries.
+8. A verified run on the intended Fedora/Python/PostgreSQL environment, as applicable.
+
+## Checkpoint 1 findings
+
+- All eight subject overview README files exist.
+- Python has four detailed lesson files and two notebooks; the first three workbook days have relevant lesson coverage, but their task-specific labs still need verification.
+- DSA has a subject guide and the workbook problem bank, but no standalone teaching/lab pack.
+- Linux/Fedora, Bash, networking, Git/GitHub, PostgreSQL/SQL and open-source have overview guides; detailed lesson packs, datasets and lab assets remain to be built.
+- Dedicated mentor guidance, detailed mock-interview materials and verified student journey repositories remain outstanding.
+
+## Next execution order
+
+1. Review the day-by-day mappings and resolve any scope/prerequisite gaps.
+2. Build the first complete teaching pack for Days 1–6 as a pilot, including runnable code and datasets.
+3. Dry-run the pilot with a beginner lens; fix confusing instructions before scaling the pattern to later days.
+4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit.
+
+The detailed row-level fields (exact workbook scope, acceptance text and evidence) are maintained in the workbook’s **Traceability Matrix** sheet.
