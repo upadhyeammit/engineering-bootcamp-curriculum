@@ -60,6 +60,10 @@ ip neigh
 
 Record the entries shown, or, if the command prints nothing, explicitly record that `ip neigh` returned no entries and show the command you ran. An empty neighbour cache is a valid observation and not a failure.
 
+### If an address or default route is absent
+
+If `ip addr` shows no private IPv4 address on a real network interface, or `ip route` shows no `default via` route, record that exact observation. This can happen when the workstation is disconnected or the network does not provide IPv4 routing. Do not invent values or change network settings. Ask the mentor to confirm the intended network connection. If the field remains unavailable, include the output and the mentor-confirmed environment limitation in the evidence; do not treat the missing field alone as a learner mistake.
+
 ### 4. Save evidence
 
 Save the commands and outputs/notes in `~/engineering/day28/evidence.txt` or your private journey workspace, including:
@@ -79,7 +83,7 @@ Save the commands and outputs/notes in `~/engineering/day28/evidence.txt` or you
 ## Acceptance criteria
 
 - [ ] Demonstrate all three mandatory commands: `ip addr`, `ip route` and `ip neigh`.
-- [ ] Correctly identify an interface, private IP address and default gateway from the output.
+- [ ] Correctly identify an interface, private IP address and default gateway when they are present; if a private IPv4 address or default route is absent, record the exact output and mentor-confirmed environment limitation without changing configuration.
 - [ ] Report neighbour information or explicitly and accurately record an empty neighbour result.
 - [ ] Explain in plain language what each command shows and that all commands are read-only and make no network changes.
 - [ ] The evidence is included with Gate G4 materials.
