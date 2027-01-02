@@ -26,15 +26,19 @@ You have completed Days 1–14 and can:
 - run scripts from a project folder;
 - work with lists, dictionaries and generators.
 
-Create a project folder and copy the fixtures into it:
+From the root of your cloned curriculum repository (the folder containing `labs/`), create the project folder and copy all four fixtures:
 
 ```bash
 mkdir -p ~/engineering/day15
+cp labs/data/day15/buggy_debug.py ~/engineering/day15/
+cp labs/data/day15/logging_demo.py ~/engineering/day15/
+cp labs/data/day15/rows_good.csv ~/engineering/day15/
+cp labs/data/day15/rows_with_bad_row.csv ~/engineering/day15/
 cd ~/engineering/day15
 pwd
 ```
 
-Copy `buggy_debug.py`, `logging_demo.py`, `rows_good.csv` and `rows_with_bad_row.csv` from this curriculum repository's `labs/data/day15/` folder into `~/engineering/day15/`. Keep the original fixtures in the curriculum repository unchanged. Edit only your copies.
+Keep the original fixtures in the curriculum repository unchanged. Edit only your copies.
 
 Your folder should look like:
 
