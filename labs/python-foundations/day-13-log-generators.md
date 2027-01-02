@@ -21,15 +21,16 @@ You have completed Days 1–12 and can:
 - use loops, conditions and lists;
 - create modules and run a `.py` file from a project folder.
 
-Create a project folder and copy the fixture into it:
+From the root of your cloned curriculum repository (the folder containing `labs/`), create the project folder and copy the fixture:
 
 ```bash
 mkdir -p ~/engineering/day13
+cp labs/data/day13/sample.log ~/engineering/day13/sample.log
 cd ~/engineering/day13
 pwd
 ```
 
-Copy `sample.log` from this curriculum repository's `labs/data/day13/` folder into `~/engineering/day13/`. Keep the original fixture unchanged. Your folder should now look like:
+Keep the original fixture in the curriculum repository unchanged. Your folder should now look like:
 
 ```text
 day13/
