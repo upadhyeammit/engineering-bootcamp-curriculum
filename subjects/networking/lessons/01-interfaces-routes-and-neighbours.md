@@ -140,7 +140,7 @@ Then complete the [Day 28 lab](../../../labs/networking/day-28-network-inspectio
 
 Complete the [Day 28 lab](../../../labs/networking/day-28-network-inspection.md) using only read-only commands.
 
-**Deliverable:** Saved `ip addr`, `ip route` and `ip neigh` output or notes identifying an interface, a private IP address, the default gateway and neighbour entries (or a recorded empty result), plus a plain-language explanation of each command. Include this evidence in your Gate G4 evidence pack.
+**Deliverable:** Save `ip addr`, `ip route` and `ip neigh` output or notes. Identify an interface, private IPv4 address and default gateway when present, and record neighbour entries or an empty result. If the private IPv4 address or default route is absent, include the exact output and the mentor-confirmed environmental limitation instead of inventing a value or changing configuration. Add a plain-language explanation of each command and include this evidence in your Gate G4 pack.
 
 ## Reflection
 
