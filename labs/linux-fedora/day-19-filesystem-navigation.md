@@ -68,13 +68,11 @@ The `/tmp` directory exists on Linux systems. Navigate there read-only and retur
 cd /tmp
 pwd
 ls
-cd ../home
-pwd
-cd ~/engineering/day19
+cd "$HOME/engineering/day19"
 pwd
 ```
 
-(Your Home path may include your username; `~` and the actual absolute path both work.)
+`$HOME` expands to your full Home directory path (for example, `/home/your-user`), so this command uses an absolute path even though you do not need to type your username. The earlier `cd ../home` would be a relative path, so do not use it for this absolute-path exercise.
 
 ### 4. Verify the practice tree
 
