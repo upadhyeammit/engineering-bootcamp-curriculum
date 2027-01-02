@@ -11,10 +11,17 @@
 Read all student rows from a CSV file and calculate the average mark.
 
 ## Prepare the project
-1. Create ~/engineering/day06.
-2. Copy students.csv from the curriculum repository's labs/data/ folder into this project folder.
-3. Create csv_report.py in the same folder.
-4. Use Python's standard-library csv module.
+
+From the root of your cloned curriculum repository, run:
+
+```bash
+mkdir -p ~/engineering/day06
+cp labs/data/students.csv ~/engineering/day06/students.csv
+cd ~/engineering/day06
+pwd
+```
+
+The copy command assumes your current directory is the curriculum repository root (the folder containing `labs/`). Then create `csv_report.py` in `~/engineering/day06` and use Python's standard-library `csv` module. Keep the repository's original fixture unchanged.
 
 ## Requirements
 1. Open the file with newline="" and encoding="utf-8".
