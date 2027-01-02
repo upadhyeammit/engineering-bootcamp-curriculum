@@ -33,7 +33,9 @@ name,marks
 Asha,80
 Ravi,65
 ~~~
-The import statement here makes Python's built-in CSV tools available. You only need to recognise this use of an existing standard-library module; creating your own modules and packages is taught on Day 9.\n\nUse DictReader when the first row contains column names:
+The import statement here makes Python's built-in CSV tools available. You only need to recognise this use of an existing standard-library module; creating your own modules and packages is taught on Day 9.
+
+Use DictReader when the first row contains column names:
 ~~~python
 import csv
 
