@@ -142,6 +142,25 @@ A first beginner-facing pilot for Days 1–6 is now in the repository:
 
 This is a **draft pilot**, not yet a validated teaching pack. The next quality step is a beginner dry-run: follow the instructions literally from a clean project directory, check every link and expected output, and remove any step that assumes a concept not yet taught. The first three existing Python lessons remain in place; their full beginner dry-run is also pending.
 
+## Mentor-side desk dry-run — 2 January 2027
+
+A mentor-side desk dry-run of the Days 1–6 specifications was completed against the workbook, lessons, labs, fixture and the two existing Python notebooks. Representative executable checks passed:
+
+- Day 1: all three workbook calculator input pairs.
+- Day 2: all 12 grade boundary/range values, including rejection of -1 and 101.
+- Day 3: multiplication tables for inputs 1 and 10, each producing ten results.
+- Day 4: empty text, “Hello World”, “AEIOU” and “rhythm”.
+- Day 5: dictionary add, find, update and missing-key behaviour.
+- Day 6: five CSV rows, total 380, average 76.0.
+
+Two documentation defects were corrected during this pass:
+- Day 2's illustrative conditional example now uses the exact workbook grade bands and explicitly rejects out-of-range marks.
+- Day 6's literal escaped newline characters between the CSV explanation and DictReader example were replaced with normal Markdown paragraph spacing.
+
+The Day 4 traceability target was also corrected to the actual committed DSA string-traversal lesson and vowel-count lab. Days 5 and 6 now point to their actual lesson/lab files and Day 6 fixture.
+
+**Important boundary:** this is a mentor-side specification and representative-code check. It does not establish that Shravani or Kadambari can follow the instructions independently on their own Fedora workstations. Their learner-led observation remains pending.
+
 ## Next execution order
 
 1. Review the day-by-day mappings and resolve any scope/prerequisite gaps.
