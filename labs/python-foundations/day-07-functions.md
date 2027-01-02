@@ -51,7 +51,7 @@ Add these functions, one at a time:
 3. `multiply(a, b)` — returns `a * b`.
 4. `safe_divide(a, b)` — returns `a / b`, but returns `None` when `b == 0`.
 5. `average(numbers)` — returns the arithmetic mean of a non-empty list of numbers.
-   - Choose the empty-list policy for `average([])`. In this programme, use `ValueError`.
+   - `average([])` must raise `ValueError` with a clear message. Returning `None` is not accepted for this task.
    - Add an `if` check at the start of `average`; if the list is empty, raise `ValueError` with a clear message.
    - Otherwise calculate the total with a loop, divide by the number of items, and return the result.
 
