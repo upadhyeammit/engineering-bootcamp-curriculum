@@ -54,7 +54,7 @@ cd ~/engineering-practice
 pwd
 ```
 
-Use this directory for temporary exercises. Keep important work in the learner's GitHub journey repository.
+Use this directory for temporary, general practice only. It is not the location for mandatory daily deliverables. Those belong in the matching `~/engineering/dayNN` folder (for example, `~/engineering/day01` for Day 1). Keep the required deliverables and evidence in the learner's individual GitHub journey repository. You do not need to move the whole `engineering-practice` folder into that repository.
 
 ## Terminal safety
 
