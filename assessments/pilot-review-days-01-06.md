@@ -1,6 +1,6 @@
 # Pilot Review — Days 1–6
 
-**Review status:** specification-level dry-run completed. This is not a learner usability test and does not certify the students' Fedora workstations.
+**Review status:** mentor-side specification and representative-code desk dry-run completed on 2 January 2027. This is not a learner usability test and does not certify the students' Fedora workstations.
 
 ## Scope reviewed
 
@@ -21,7 +21,7 @@
 | 5 | Dictionary phonebook | Add, find, update and missing-name behaviour | Pass |
 | 6 | CSV average report | Five fixture rows, total 380 and average 76.0 | Pass |
 
-These are specification/reference checks. They do not replace running each learner's own implementation or observing their explanation.
+These checks were executed in a temporary test directory using small reference implementations and the supplied fixture. They validate the workbook's expected behaviour and sample data, not the students' own code. They do not replace running each learner's own implementation or observing their explanation.
 
 ## Findings and corrections
 
@@ -43,6 +43,13 @@ The workbook validation text previously asked learners to test missing files and
 - Day 4 DSA lesson and lab agree on lowercase normalisation and character counting. The lab adds a useful no-vowel test beyond the workbook's three required examples.
 - Day 5 lesson and lab agree on dictionary add/find/update and missing-key behaviour; duplicate-name policy is discussed rather than over-prescribed.
 - Python setup does not ask learners to modify system Python, use sudo, or create a virtual environment prematurely.
+
+## Corrections made during the desk dry-run
+
+- Updated the Day 2 illustrative conditional example to use the exact grade bands in the workbook and reject marks outside 0–100.
+- Replaced literal escaped newline characters in the Day 6 CSV lesson with normal Markdown paragraph spacing.
+- Corrected the traceability matrix's Day 4 target to the actual DSA string-traversal lesson and vowel lab, and updated Day 5–6 targets to the committed lesson/lab paths.
+- Updated the workbook traceability statuses to distinguish mentor-side desk validation from learner-led workstation validation.
 
 ## Remaining validation before declaring Days 1–6 learner-ready
 
