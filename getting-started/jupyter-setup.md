@@ -19,6 +19,8 @@ python -m pip install --upgrade pip
 python -m pip install jupyterlab
 ```
 
+**Folder note:** `~/engineering-practice/notebooks` is for guided notebook exploration. It is separate from the daily task folders such as `~/engineering/day01` and `~/engineering/day02`. Complete mandatory tasks in the normal `.py` files and folders named by each day's lab; save the required deliverables and evidence in the individual journey repository. Do not treat notebook exercises as extra mandatory submissions.
+
 ## Start JupyterLab
 
 ```bash
