@@ -23,6 +23,8 @@ cd ~/engineering/python-check
 
 The tilde (~) means the learner's home directory.
 
+**Folder note:** `~/engineering/python-check` is only a preliminary setup-check folder for `hello.py`. It is not where daily tasks are submitted. For each bootcamp day, create and use the folder named in that day's lab, normally `~/engineering/dayNN` (for example, `~/engineering/day01`). Save required deliverables and evidence in your individual journey repository as instructed.
+
 ## 3. Create and run a Python file
 
 Open the folder in VS Code or use a terminal editor. Create a file named hello.py with:
