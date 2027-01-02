@@ -15,3 +15,7 @@ Assess learners individually. Record evidence, mastery level, and a specific nex
 
 - [Days 1–6 specification review](pilot-review-days-01-06.md) — core-task checks, scope findings, and remaining learner/workstation validation.
 - [Student dry-run observation template — Days 1–6](student-dry-run-observation-days-01-06.md) — use one copy per learner during the beginner-led workstation review.
+
+## Gate checkpoints
+
+- [Gate G2 — Functions, Modules and OOP (Day 12)](gate-12-functions-modules-oop.md) — evidence review and oral explanation for Days 7–12 core tasks; optional exercises are explicitly excluded.

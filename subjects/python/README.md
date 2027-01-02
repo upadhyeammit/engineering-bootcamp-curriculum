@@ -16,8 +16,14 @@ The workbook is the source of truth for the daily order and the one mandatory co
 | 4 | DSA string traversal and counting (Python string methods support the DSA core task) | [DSA string traversal lesson](../dsa/lessons/01-string-traversal-and-counting.md); [Day 4 lab](../../labs/python-foundations/day-04-count-vowels.md) |
 | 5 | Lists, tuples, sets and dictionaries | [Lesson 05](lessons/05-collections-and-dictionaries.md); [Day 5 lab](../../labs/python-foundations/day-05-phonebook.md) |
 | 6 | Files, CSV and JSON | [Lesson 06](lessons/06-files-csv-and-json.md); [Day 6 lab](../../labs/python-foundations/day-06-csv-report.md); [students.csv fixture](../../labs/data/students.csv) |
+| 7 | Functions and return values | [Lesson 07](lessons/07-functions-and-return-values.md); [Day 7 lab](../../labs/python-foundations/day-07-functions.md) |
+| 8 | DSA milestone: valid palindrome (supporting Python: function arguments and scope) | [DSA Lesson 02](../dsa/lessons/02-valid-palindrome.md); [Day 8 DSA lab](../../labs/dsa/day-08-valid-palindrome.md); supporting [Lesson 08](lessons/08-function-arguments-and-scope.md) |
+| 9 | Modules, imports and packages | [Lesson 09](lessons/09-modules-and-packages.md); [Day 9 lab](../../labs/python-foundations/day-09-texttools-package.md) |
+| 10 | Exceptions and command-line input | [Lesson 10](lessons/10-exceptions-and-cli-input.md); [Day 10 lab](../../labs/python-foundations/day-10-safe-division.md) |
+| 11 | DSA milestone: Two Sum (supporting Python: classes and objects) | [DSA Lesson 03](../dsa/lessons/03-two-sum.md); [Day 11 DSA lab](../../labs/dsa/day-11-two-sum.md); supporting [Lesson 11](lessons/11-classes-and-objects.md) |
+| 12 | Inheritance, composition and OOP; Gate G2 | [Lesson 12](lessons/12-inheritance-composition-and-oop.md); [Day 12 lab](../../labs/python-foundations/day-12-notifier-oop.md); [Gate 12](../../assessments/gate-12-functions-modules-oop.md) |
 
-The day mapping follows the workbook's first six Python days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day.
+The day mapping follows the workbook's first twelve days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day. On Days 8 and 11 the mandatory core task is the DSA milestone; the Python topics for those days are supporting/optional learning, not a second required deliverable.
 
 ## Full subject progression
 

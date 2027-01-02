@@ -21,12 +21,12 @@
 | 4 | Implement DSA Bank Day 4: a case-insensitive vowel counter. | `subjects/dsa/README.md` | DSA string traversal lesson + Day 4 lab committed; test examples checked | Draft committed; specification checks passed (empty, mixed-case, uppercase, no-vowel); student workstation dry-run pending |
 | 5 | Build a dictionary-based phonebook with add, find and update operations. | `subjects/python/README.md` | Python collections lesson + Day 5 phonebook lab committed | Draft committed; add/find/update/missing-name specification checks passed; student workstation dry-run pending |
 | 6 | Read the supplied students.csv and print the average marks. | `subjects/python/README.md` | Python files/CSV lesson + Day 6 lab + students.csv committed | Fixture verified: 5 rows, total 380, average 76.0; student workstation dry-run pending. Workbook scope clarified: missing-file/malformed-data handling and cross-directory execution are deferred; JSON round-trip is optional. |
-| 7 | Create math utility functions and import/call them from a separate program. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 8 | Implement DSA Bank Day 8: valid palindrome using normalisation and two pointers. | `subjects/dsa/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 9 | Create and use a small texttools package. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 10 | Build a command-line division program handling invalid input and division by zero separately. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 11 | Implement DSA Bank Day 11: Two Sum, explaining brute force before the dictionary approach. | `subjects/dsa/README.md` | DSA milestone lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
-| 12 | Implement the OOP notification example: a base Notifier, EmailNotifier and ConsoleNotifier, and an AlertService that receives a Notifier. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
+| 7 | Create math utility functions and import/call them from a separate program. | `subjects/python/README.md` | Python Lesson 07 + Day 7 lab + mentor notes committed | Draft committed; reference behaviour and deterministic checks passed; student workstation dry-run pending |
+| 8 | Implement DSA Bank Day 8: valid palindrome using normalisation and two pointers. | `subjects/dsa/README.md` | DSA Lesson 02 + Day 8 lab + supporting Python Lesson 08 committed | Draft committed; normalisation and two-pointer reference checks passed; student workstation dry-run pending. Supporting Python argument/scope lesson is optional learning, not a second deliverable. |
+| 9 | Create and use a small texttools package. | `subjects/python/README.md` | Python Lesson 09 + Day 9 lab + mentor notes committed | Draft committed; package import and function contract checks passed; student workstation dry-run pending |
+| 10 | Build a command-line division program handling invalid input and division by zero separately. | `subjects/python/README.md` | Python Lesson 10 + Day 10 lab + mentor notes committed | Draft committed; valid, nonnumeric and zero-divisor CLI checks passed; student workstation dry-run pending. Custom exception class deferred until after Day 11 classes. |
+| 11 | Implement DSA Bank Day 11: Two Sum, explaining brute force before the dictionary approach. | `subjects/dsa/README.md` | DSA Lesson 03 + Day 11 lab + supporting Python Lesson 11 committed | Draft committed; brute-force and dictionary reference checks passed; student workstation dry-run pending. Supporting Python class lesson is optional learning, not a second deliverable. |
+| 12 | Implement the OOP notification example: a base Notifier, EmailNotifier and ConsoleNotifier, and an AlertService that receives a Notifier. | `subjects/python/README.md` | Python Lesson 12 + Day 12 lab + Gate G2 assessment + mentor notes committed | Draft committed; notification demo check passed; Gate G2 ready for mentor use; student workstation dry-run and learner gate validation pending |
 | 13 | Write generators for non-empty log lines and lines containing ERROR. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 14 | Produce the top three student records with the specified sort and tie-break rules. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
 | 15 | Debug the supplied script with pdb and add useful logging to a second script. | `subjects/python/README.md` | Python lesson/lab pack — planned | Gap: subject overview exists; detailed asset not yet present |
@@ -161,11 +161,24 @@ The Day 4 traceability target was also corrected to the actual committed DSA str
 
 **Important boundary:** this is a mentor-side specification and representative-code check. It does not establish that Shravani or Kadambari can follow the instructions independently on their own Fedora workstations. Their learner-led observation remains pending.
 
+## Days 7–12 draft pack progress
+
+A beginner-facing draft for Days 7–12 is now in the repository:
+
+- Python lessons 07–12, DSA milestone lessons 02–03, and one lab per mandatory core task.
+- Day 7 `math_utils.py`, Day 9 `texttools` package, Day 10 `safe_division.py`, Day 12 `notifications.py`, Day 8 valid palindrome and Day 11 Two Sum.
+- Supporting Python lessons for Day 8 arguments/scope and Day 11 classes/objects are scheduled Block A learning, not extra mandatory deliverables.
+- Mentor notes covering hint ladders and misconceptions, and Gate G2 assessment guidance for Day 12.
+- Optional extensions (`ticket_price.py`, `bank_account.py`, `FakeNotifier`, `validate_age.py`) are explicitly excluded from daily completion and from Gate G2.
+- No new shared data fixtures were added for these days; examples use inline deterministic inputs and synthetic command-line values.
+
+Local deterministic checks passed for the reference task behaviour, example CLI outputs/exit statuses, edge cases and all repository Markdown links. These checks do not replace learner validation: each learner's Fedora workstation dry-run and an observed Gate G2 conversation remain pending.
+
 ## Next execution order
 
 1. Review the day-by-day mappings and resolve any scope/prerequisite gaps.
-2. Dry-run the Days 1–6 pilot pack from a clean learner workspace, including the CSV fixture and all relative links.
-3. Fix the pilot based on the dry-run before scaling the pattern to later days.
-4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit.
+2. Dry-run the Days 1–6 pilot pack and the Days 7–12 draft pack from a clean learner workspace, including the CSV fixture and all relative links.
+3. Fix any issues found in the dry-run before scaling the pattern to later days.
+4. Continue subject packs and lab assets in workbook order, then build the assessment and mentor toolkit for later days.
 
 The detailed row-level fields (exact workbook scope, acceptance text, evidence, DSA milestone preparation, fixture dependencies and the per-day core-task scope audit) are maintained in the workbook’s **Traceability Matrix** sheet.

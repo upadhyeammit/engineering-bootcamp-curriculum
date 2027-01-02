@@ -1,0 +1,10 @@
+# DSA Labs
+
+These labs support the mandatory DSA milestone days. Each lab describes only that day's one mandatory core task; extra practice is clearly optional.
+
+- [Day 8 — Valid Palindrome](day-08-valid-palindrome.md)
+- [Day 11 — Two Sum](day-11-two-sum.md)
+
+The Day 4 Count Vowels lab remains in the Python Foundations folder for link compatibility: [Day 4 — Count Vowels](../python-foundations/day-04-count-vowels.md).
+
+For the full DSA sequence and the nine mandatory milestone days, see the [DSA subject guide](../../subjects/dsa/README.md).
