@@ -17,6 +17,12 @@ Understand how computers communicate and use basic tools to inspect name resolut
 9. Latency and packet loss.
 10. Basic troubleshooting.
 
+## Day lessons
+
+- [Lesson 01 — Interfaces, Routes and Neighbours](lessons/01-interfaces-routes-and-neighbours.md) — Day 28
+
+The matching task lab is in the [Networking labs index](../../labs/networking/README.md). Day 28 uses read-only `ip addr`, `ip route` and `ip neigh` inspection; ping and tracepath are optional.
+
 ## Useful inspection tools
 
 ```bash

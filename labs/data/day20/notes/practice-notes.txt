@@ -1,0 +1,3 @@
+Day 20 practice notes.
+Search the two log files for matching text.
+Keep the original source files unchanged.

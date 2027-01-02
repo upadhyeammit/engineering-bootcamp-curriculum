@@ -1,0 +1,7 @@
+INFO 10.0.0.5 request started
+WARN 10.0.0.5 slow response
+ERROR 10.0.0.8 request failed
+INFO 10.0.0.8 retry scheduled
+ERROR 10.0.0.5 timeout
+WARN 10.0.0.9 retry scheduled
+INFO 10.0.0.9 request completed

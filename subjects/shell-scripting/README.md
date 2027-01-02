@@ -17,6 +17,13 @@ Automate small, repeatable tasks with readable and safe shell scripts.
 9. Reading files and processing text.
 10. Basic validation and error handling.
 
+## Day lessons
+
+- [Lesson 01 — Variables, Arguments and Exit Status](lessons/01-variables-arguments-and-exit-status.md) — Day 25
+- [Lesson 02 — Conditionals, Loops and Functions](lessons/02-conditionals-loops-and-functions.md) — Day 26
+
+The matching task labs are in the [Shell Scripting labs index](../../labs/shell-scripting/README.md).
+
 ## Practice principles
 
 - Quote variables unless intentional word splitting is required.

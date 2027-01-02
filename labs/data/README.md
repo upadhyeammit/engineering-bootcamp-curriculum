@@ -51,3 +51,42 @@ Used by the Day 15 lab. Copy these files into the learner's Day 15 project folde
 - `day15/rows_with_bad_row.csv` — three rows with line 2 as `Ravi,not-a-number`; expected log levels are INFO start, WARNING for skipped malformed row at line 2, INFO completed.
 
 The missing-file scenario uses a nonexistent path such as `missing.csv`; expected log levels are INFO start, ERROR naming the path, then a clean return with no traceback.
+
+## Day 20 — `day20/` log search fixture
+
+Used by the Day 20 `find`/`grep` pipeline lab. Copy the `day20/` folder into the learner's Day 20 project folder before searching; keep the repository originals unchanged.
+
+Tree:
+
+```text
+day20/
+├── logs/
+│   ├── app.log              # 7 log lines
+│   └── worker.log           # 5 log lines
+└── notes/
+    └── practice-notes.txt   # 3 non-log lines
+```
+
+- Total log lines across the two `.log` files: **12** (7 in `app.log`, 5 in `worker.log`).
+- `notes/practice-notes.txt` is a non-log text file; it has 3 plain sentences and contains no uppercase `ERROR`, `WARN`, `INFO` or IP addresses.
+- Each log line has the form `<LEVEL> <IP> <message>`.
+
+Documented expected matches and counts (case-sensitive, searches confined to the copied fixture):
+
+| Search or check | Expected result |
+|---|---|
+| `find logs -type f -name "*.log"` | `logs/app.log`, `logs/worker.log` |
+| `find . -type f -name "*.txt"` | `./notes/practice-notes.txt` |
+| `ERROR` lines | 4: `logs/app.log:3`, `logs/app.log:5`, `logs/worker.log:2`, `logs/worker.log:5` |
+| `WARN` lines | 3: `logs/app.log:2`, `logs/app.log:6`, `logs/worker.log:3` |
+| `INFO` lines | 5: `logs/app.log:1`, `logs/app.log:4`, `logs/app.log:7`, `logs/worker.log:1`, `logs/worker.log:4` |
+| Files containing `ERROR` (`grep -R -l`) | 2: `logs/app.log`, `logs/worker.log` |
+| Repeated IP `10.0.0.5` | 4 lines: `app.log:1,2,5`, `worker.log:3` |
+| Repeated IP `10.0.0.8` | 4 lines: `app.log:3,4`, `worker.log:1,2` |
+| Repeated IP `10.0.0.9` | 4 lines: `app.log:6,7`, `worker.log:4,5` |
+
+Only the `find`/`grep` pipeline and explanation are mandatory; counts, `WARN`/`INFO`/repeated-IP searches and report files are optional reinforcement.
+
+## Day 27 — `day27/marks.txt`
+
+Optional reinforcement fixture for the Day 27 `awk`/`sed` marks report. It contains six simple comma-separated `roll,name,marks` rows (`101,Aarav,88` through `106,Ravi,74`). It is not used by the mandatory Day 27 Maximum Depth of Binary Tree task, and the optional report is not a full CSV parser.

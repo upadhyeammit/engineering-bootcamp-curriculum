@@ -1,0 +1,5 @@
+INFO 10.0.0.8 job started
+ERROR 10.0.0.8 worker failed
+WARN 10.0.0.5 queue delayed
+INFO 10.0.0.9 job completed
+ERROR 10.0.0.9 job aborted

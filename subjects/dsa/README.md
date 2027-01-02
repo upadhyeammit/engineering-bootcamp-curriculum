@@ -31,6 +31,8 @@ On these days, the DSA problem is the only mandatory core task; the other subjec
 - [Day 11 — Two Sum](lessons/03-two-sum.md) and the [Day 11 Two Sum lab](../../labs/dsa/day-11-two-sum.md) support brute force comparison and dictionary lookup.
 - [Day 16 — Valid Parentheses](lessons/04-valid-parentheses.md) and the [Day 16 Valid Parentheses lab](../../labs/dsa/day-16-valid-parentheses.md) support list-as-stack matching and bracket-order reasoning.
 - [Day 18 — Maximum Average Subarray I](lessons/05-maximum-average-subarray.md) and the [Day 18 Maximum Average Subarray I lab](../../labs/dsa/day-18-maximum-average-subarray.md) support fixed-size sliding windows and complexity reasoning.
+- [Day 23 — Linked Lists](lessons/06-linked-lists.md) and the [Day 23 Build and Print a Linked List lab](../../labs/dsa/day-23-linked-list.md) support simple `Node(value, next)` structures, traversal and end-of-list reasoning.
+- [Day 27 — Binary Trees and Maximum Depth](lessons/07-binary-trees-and-maximum-depth.md) and the [Day 27 Maximum Depth of Binary Tree lab](../../labs/dsa/day-27-maximum-depth-binary-tree.md) support recursive DFS, the empty-tree base case and balanced/skewed tree testing.
 
 Later DSA milestone lessons will be added in workbook order as their blocks are built.
 

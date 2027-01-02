@@ -20,3 +20,4 @@ Assess learners individually. Record evidence, mastery level, and a specific nex
 
 - [Gate G2 — Functions, Modules and OOP (Day 12)](gate-12-functions-modules-oop.md) — evidence review and oral explanation for Days 7–12 core tasks; optional exercises are explicitly excluded.
 - [Gate G3 — Python Engineering Foundations (Day 18)](gate-18-python-engineering.md) — cumulative Days 1–18 evidence review including the Day 17 virtual-environment/pytest project, debugging/logging and mandatory DSA milestones; optional Ruff and non-milestone practice are explicitly excluded.
+- [Gate G4 — Linux + Bash (Day 28)](gate-28-linux-bash.md) — mandatory Days 19–28 evidence review including shell script contract tests, safe process handling, journal permission boundaries, DSA milestones and Day 28 `ip addr`/`ip route`/`ip neigh` inspection; optional practice is explicitly excluded.
