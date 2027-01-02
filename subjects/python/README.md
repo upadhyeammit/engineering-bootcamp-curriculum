@@ -22,8 +22,14 @@ The workbook is the source of truth for the daily order and the one mandatory co
 | 10 | Exceptions and command-line input | [Lesson 10](lessons/10-exceptions-and-cli-input.md); [Day 10 lab](../../labs/python-foundations/day-10-safe-division.md) |
 | 11 | DSA milestone: Two Sum (supporting Python: classes and objects) | [DSA Lesson 03](../dsa/lessons/03-two-sum.md); [Day 11 DSA lab](../../labs/dsa/day-11-two-sum.md); supporting [Lesson 11](lessons/11-classes-and-objects.md) |
 | 12 | Inheritance, composition and OOP; Gate G2 | [Lesson 12](lessons/12-inheritance-composition-and-oop.md); [Day 12 lab](../../labs/python-foundations/day-12-notifier-oop.md); [Gate 12](../../assessments/gate-12-functions-modules-oop.md) |
+| 13 | Generators and log processing | [Lesson 13](lessons/13-generators.md); [Day 13 lab](../../labs/python-foundations/day-13-log-generators.md); [sample.log](../../labs/data/day13/sample.log) |
+| 14 | Comprehensions and deterministic record sorting | [Lesson 14](lessons/14-comprehensions-and-sorting.md); [Day 14 lab](../../labs/python-foundations/day-14-top-three-students.md); [student records fixture](../../labs/data/day14/student_records.json) |
+| 15 | Debugging with `pdb` and application logging | [Lesson 15](lessons/15-debugging-and-logging.md); [Day 15 lab](../../labs/python-foundations/day-15-debugging-and-logging.md); [Day 15 fixtures](../../labs/data/README.md) |
+| 16 | DSA milestone: Valid Parentheses using a stack | [DSA Lesson 04](../dsa/lessons/04-valid-parentheses.md); [Day 16 DSA lab](../../labs/dsa/day-16-valid-parentheses.md); optional supporting [Lesson 16 preview](lessons/16-virtual-environments-preview.md) |
+| 17 | Project virtual environment and unit testing with pytest; Gate G3 | [Lesson 17](lessons/17-unit-testing-with-pytest.md); [Day 17 lab](../../labs/python-foundations/day-17-pytest-project.md); [Gate 18](../../assessments/gate-18-python-engineering.md) |
+| 18 | DSA milestone: Maximum Average Subarray I using sliding window; Gate G3 | [DSA Lesson 05](../dsa/lessons/05-maximum-average-subarray.md); [Day 18 DSA lab](../../labs/dsa/day-18-maximum-average-subarray.md); optional supporting [Lesson 18 preview](lessons/18-ruff-and-pep8-preview.md) |
 
-The day mapping follows the workbook's first twelve days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day. On Days 8 and 11 the mandatory core task is the DSA milestone; the Python topics for those days are supporting/optional learning, not a second required deliverable.
+The day mapping follows the workbook's first eighteen days. Lesson numbers are concept lessons, not a claim that each lesson equals one workbook day. On Days 8, 11, 16 and 18 the mandatory core task is the DSA milestone; the Python topics for those days are supporting/optional learning, not a second required deliverable. The Day 16 virtual-environment preview and Day 18 Ruff/PEP 8 preview are optional supporting material. The Day 14 optional filtering, unique-department and name-to-score outputs are also excluded from the mandatory task and Gate G3.
 
 ## Full subject progression
 

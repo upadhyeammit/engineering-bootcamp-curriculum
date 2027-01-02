@@ -29,8 +29,10 @@ On these days, the DSA problem is the only mandatory core task; the other subjec
 - [Day 4 — String traversal and counting](lessons/01-string-traversal-and-counting.md) and the [Day 4 Count Vowels lab](../../labs/python-foundations/day-04-count-vowels.md) support the mandatory task.
 - [Day 8 — Valid palindrome](lessons/02-valid-palindrome.md) and the [Day 8 Valid Palindrome lab](../../labs/dsa/day-08-valid-palindrome.md) support normalisation and two pointers.
 - [Day 11 — Two Sum](lessons/03-two-sum.md) and the [Day 11 Two Sum lab](../../labs/dsa/day-11-two-sum.md) support brute force comparison and dictionary lookup.
+- [Day 16 — Valid Parentheses](lessons/04-valid-parentheses.md) and the [Day 16 Valid Parentheses lab](../../labs/dsa/day-16-valid-parentheses.md) support list-as-stack matching and bracket-order reasoning.
+- [Day 18 — Maximum Average Subarray I](lessons/05-maximum-average-subarray.md) and the [Day 18 Maximum Average Subarray I lab](../../labs/dsa/day-18-maximum-average-subarray.md) support fixed-size sliding windows and complexity reasoning.
 
-The remaining DSA milestone lessons will be added in workbook order.
+Later DSA milestone lessons will be added in workbook order as their blocks are built.
 
 ## Suggested progression
 

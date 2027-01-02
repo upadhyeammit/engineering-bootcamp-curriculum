@@ -1,0 +1,8 @@
+INFO service started
+ERROR database connection failed
+WARNING retry scheduled
+
+INFO request accepted
+error token not matched by uppercase filter
+ERROR timeout while contacting upstream
+INFO service stopped

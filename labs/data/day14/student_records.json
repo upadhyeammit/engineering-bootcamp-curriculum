@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Riya",
+    "score": 91,
+    "department": "Computer"
+  },
+  {
+    "name": "Aarav",
+    "score": 96,
+    "department": "Computer"
+  },
+  {
+    "name": "Mira",
+    "score": 91,
+    "department": "IT"
+  },
+  {
+    "name": "Kabir",
+    "score": 45,
+    "department": "Electronics"
+  },
+  {
+    "name": "Anaya",
+    "score": 96,
+    "department": "IT"
+  },
+  {
+    "name": "Dev",
+    "score": 84,
+    "department": "Computer"
+  },
+  {
+    "name": "Isha",
+    "score": 91,
+    "department": "IT"
+  },
+  {
+    "name": "Neel",
+    "score": 0,
+    "department": "Electronics"
+  }
+]
