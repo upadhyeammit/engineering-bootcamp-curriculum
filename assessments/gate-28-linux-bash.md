@@ -41,7 +41,7 @@ The workbook names the gate **Linux + Bash**, with evidence **Script, test outpu
 | Bash system summary | 25 | `system_summary.sh`, outputs from both `bash` and `./`, successful exit status, required fields and explanation |
 | Bash directory validation script | 26 | `backup_check.sh`, recursive count and large-file/`None` output, space-path handling, and exit statuses for valid, missing, nonexistent and non-directory inputs |
 | Binary-tree DSA milestone | 27 | `max_depth.py` with simple nodes and recursive DFS, results for empty (`0`), single-node (`1`), balanced and skewed trees, and explanation of base case and maximum |
-| Fedora networking inspection | 28 | Captured read-only `ip addr`, `ip route` and `ip neigh` output/notes identifying interface, private IP, default gateway and neighbour information or recorded empty neighbour result |
+| Fedora networking inspection | 28 | Captured read-only `ip addr`, `ip route` and `ip neigh` output/notes identifying interface, private IP and default gateway when present, plus neighbour information or recorded empty result; if private IPv4/default route is unavailable, exact output and mentor-confirmed environment limitation |
 
 ### Workbook discrepancy — Day 28 networking evidence
 
@@ -178,9 +178,11 @@ Check that the implementation uses recursive DFS with a simple node structure, n
 
 Inspect the learner's saved evidence for all three commands:
 
-- `ip addr` — identify an interface and private IPv4 address;
-- `ip route` — identify the default route/gateway;
+- `ip addr` — identify an interface and private IPv4 address when present; if none is present, record the exact output;
+- `ip route` — identify the default route/gateway when present; if none is present, record the exact output;
 - `ip neigh` — report entries or an explicitly recorded empty result and show the command.
+
+If the private IPv4 address or default route is absent, ask the mentor to confirm the intended network connection. Accept the documented environmental limitation only when the output is recorded and the mentor confirms that the missing field is not caused by an avoidable connection/setup issue. Do not ask the learner to change network configuration or use `sudo`.
 
 Ask what each command shows and what `ip route`/`ip neigh` show that `ip addr` alone does not. Confirm no `sudo`, network configuration change or service change occurred. Ping and `tracepath` are optional and must not be required.
 
