@@ -76,7 +76,7 @@ Save the commands and outputs/notes in `~/engineering/day28/evidence.txt` or you
 ## Evidence to submit
 
 - Captured read-only output or notes for all three commands: `ip addr`, `ip route` and `ip neigh`.
-- Identification of an interface, private IP address, default gateway and neighbour information (or an explicit acknowledged empty result).
+- Identification of an interface, private IP address and default gateway when present, plus neighbour information or an explicit empty result; if private IPv4/default route is unavailable, the exact output and mentor-confirmed environment limitation.
 - A plain-language explanation of each command and why it is read-only.
 - This evidence must be included in the Gate G4 evidence pack.
 
