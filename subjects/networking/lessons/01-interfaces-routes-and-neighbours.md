@@ -94,6 +94,14 @@ Read it as:
 
 On a quiet or freshly started machine, `ip neigh` may print **nothing**. That is a valid observation: record that it returned no entries and show the command you ran. Do not try to force entries or change networking settings.
 
+## If the workstation has no private IPv4 address or default route
+
+A disconnected workstation, an IPv6-only network or a local network configuration may show no private IPv4 address or no `default via` route. This is an environmental observation, not a reason to change the machine.
+
+- Record the exact `ip addr` and `ip route` output and state which expected field is absent.
+- Do not invent an address or gateway, and do not change network settings, restart networking or use `sudo` to force a result.
+- Ask the mentor to confirm that the workstation is connected to its intended network. If the field is still genuinely unavailable, record the limitation and have the mentor assess the explanation as an environment exception rather than marking the learner's command interpretation incorrect.
+
 ## Guided practice
 
 This practice prepares you for the lab; it is not a second required deliverable.
