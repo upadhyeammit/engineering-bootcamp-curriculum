@@ -238,7 +238,7 @@ The utility functions must take their inputs as arguments and must not call `inp
 - `average(numbers)` returns the arithmetic mean of a non-empty list of numbers.
 - `average([])` raises `ValueError` with a clear message because there is no number to divide by.
 
-Choose and document one empty-average policy in your notes: return `None` or raise `ValueError`. The workbook requires the `ValueError` option to be implemented. In this programme, use `ValueError` for `average([])`.
+There is one required policy in this programme: `average([])` must raise `ValueError` with a clear message. Returning `None` is not accepted for this task. You will learn how to catch this exception on Day 10.
 
 ### Suggested checks
 
