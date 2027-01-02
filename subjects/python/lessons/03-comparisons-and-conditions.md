@@ -64,14 +64,18 @@ Indentation shows which statements belong to a block. Use consistent indentation
 
 ```python
 score = 72
-if score >= 80:
-    print("Excellent")
+if score < 0 or score > 100:
+    print("Mark must be between 0 and 100")
+elif score >= 90:
+    print("Grade A")
+elif score >= 75:
+    print("Grade B")
 elif score >= 60:
-    print("Good")
+    print("Grade C")
 elif score >= 40:
-    print("Needs more practice")
+    print("Grade D")
 else:
-    print("Review the fundamentals")
+    print("Grade F")
 ```
 
 Python checks conditions from top to bottom and runs the first matching block. Order matters. Use these exact workbook grade bands: 90–100 = A, 75–89 = B, 60–74 = C, 40–59 = D, and below 40 = F. Reject marks below 0 or above 100.
